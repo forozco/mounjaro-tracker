@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T06:54-06:00",
+ "generado": "2026-11-30T21:43-06:00",
  "zona": "CDMX · Narvarte Oriente",
  "cp": "03023",
  "horizonte_plumas": 4,
@@ -977,24 +977,6 @@
  },
  "banners": [
   {
-   "pharmacy": "sanpablo",
-   "pharmacy_name": "Farmacias San Pablo",
-   "pagina": "https://www.farmaciasanpablo.com.mx/",
-   "src": "https://cdn-1.assets.spapi.io/a3bd24e6-7174-409c-ab8a-2d16d30cd531.jpg",
-   "link": "",
-   "alt": "Retail Media Slide",
-   "texto": "Desdi\nAhorra\nCon el programa enlace\n0%\n40%\nen\nvenza\nos\nmeros\ness,\nen la 19 compra\neS\nen todas las compras\nObtén 3 o 6 MSI\nE\nmounjaro”\nmounjaro'(J\nmounjaro (JE\nmounjaro”\nmounjaro'\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\nmouifaro”\nEnvío GRATIS*\nSolución\nSolución\nSolución\nSolución\nSolución\ntirtepatida,\n€ Mounjaro\ncoo BBVA\n15 mg/0.S mL.\n12.5 m9/0.6 mL.\n10 mg/0.6 mL.\n5 mg/0.6 mL.\n25%\nSolución\nInyectable\nInyectable\n7.5 mg/0.6 mL.\nInyectable\nInyectable\n25 mg/0SmL\nTirzepatida 2.5 MG\n",
-   "promos": [
-    "6 meses sin intereses",
-    "Vigencia: del 05 de noviembre de 2026 al 30 de junio de 2027",
-    "Escalonado por compra: 20% → 35%"
-   ],
-   "condicion": "Tarjeta Enlace Lilly",
-   "canal": "Solo en sucursal",
-   "hash": "9bbabb9219e6",
-   "thumb": "img/9bbabb9219e6.jpg"
-  },
-  {
    "pharmacy": "yza",
    "pharmacy_name": "Farmacias YZA",
    "pagina": "https://www.yza.mx/",
@@ -1025,6 +1007,20 @@
    "canal": null,
    "hash": "849c9b4f2e31",
    "thumb": "img/849c9b4f2e31.jpg"
+  },
+  {
+   "pharmacy": "ahorro",
+   "pharmacy_name": "Farmacias del Ahorro",
+   "pagina": "https://www.fahorro.com/",
+   "src": "https://production-media.fahorro.com/media/wysiwyg/Banners_home_GLP_1_1400x480_2_1.jpg",
+   "link": "https://www.fahorro.com/control-de-peso",
+   "alt": "",
+   "texto": "0\nvease\nmouifjaro\" AEREA\nSolución\ntrzepatida\nMEJOR VERSIÓN\nInyectable\n5mg/0.5 ml\nFórmis\nprue\nestá AQUÍ\nmn\nútirzepatida\nmouilaro (CERA\nrra pco\n“olución\n> 025imaldosis\nayectable.\n.S mg/0.6 ml\nAprovecha\nno\ntao\n2 ts\nSemaglutida\n%\nFoundayz” WEE\ne\ny\nunas\ngim\nFonos me comen\nSam\nprecios especiales\nOrforglipron\name\nTableta\ncon tu\nmoneoeno DeL AHomo (2d\nVía do administración: Oral.\ne\ny\nDimite\nda rancho\nAra\n[\nTo queremos. bon.\nE)\nSemaglutida\nmE\npa\nASÓLO\nEl\n$2,900\nFound\nENVÍO GRATIS\nmounjaro Wegovy'\n(ortorg",
+   "promos": [],
+   "condicion": "Monedero de la farmacia",
+   "canal": null,
+   "hash": "855fbe3616d9",
+   "thumb": "img/855fbe3616d9.jpg"
   },
   {
    "pharmacy": "ahorro",
@@ -1141,6 +1137,24 @@
    "canal": null,
    "hash": "7f303ee0f405",
    "thumb": "img/7f303ee0f405.jpg"
+  },
+  {
+   "pharmacy": "sanpablo",
+   "pharmacy_name": "Farmacias San Pablo",
+   "pagina": "https://www.farmaciasanpablo.com.mx/",
+   "src": "https://cdn-1.assets.spapi.io/a3bd24e6-7174-409c-ab8a-2d16d30cd531.jpg",
+   "link": "",
+   "alt": "Retail Media Slide",
+   "texto": "Desdi\nAhorra\nCon el programa enlace\n0%\n40%\nen\nvenza\nos\nmeros\ness,\nen la 19 compra\neS\nen todas las compras\nObtén 3 o 6 MSI\nE\nmounjaro”\nmounjaro'(J\nmounjaro (JE\nmounjaro”\nmounjaro'\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\nmouifaro”\nEnvío GRATIS*\nSolución\nSolución\nSolución\nSolución\nSolución\ntirtepatida,\n€ Mounjaro\ncoo BBVA\n15 mg/0.S mL.\n12.5 m9/0.6 mL.\n10 mg/0.6 mL.\n5 mg/0.6 mL.\n25%\nSolución\nInyectable\nInyectable\n7.5 mg/0.6 mL.\nInyectable\nInyectable\n25 mg/0SmL\nTirzepatida 2.5 MG\n",
+   "promos": [
+    "6 meses sin intereses",
+    "Vigencia: del 05 de noviembre de 2026 al 30 de junio de 2027",
+    "Escalonado por compra: 20% → 35%"
+   ],
+   "condicion": "Tarjeta Enlace Lilly",
+   "canal": "Solo en sucursal",
+   "hash": "9bbabb9219e6",
+   "thumb": "img/9bbabb9219e6.jpg"
   }
  ],
  "errores": {},
@@ -1162,7 +1176,7 @@
    "id": "benavides-escalonado",
    "nombre": "Benavides · Descuento Escalonado Mounjaro",
    "url": "https://www.benavides.com.mx/terminos-y-condiciones",
-   "verificado": "2026-11-30T06:54-06:00",
+   "verificado": "2026-11-30T21:43-06:00",
    "cambio": false,
    "error": null,
    "texto": "Descuento aplica presentando la tarjeta Benavides Recompensas, limitado a 2 piezas de cualquier presentación al mes (30 días) por cliente. El descuento es intransferible y está ligado a la tarjeta Benavides Recompensas, que recibe la comunicación. Promoción válida con un máximo de 2 piezas por cliente, sin importar la presentación. El límite es total por marca, no por presentación. El descuento se aplicará a las 2 piezas de menor precio. Promoción sujeta a la compra de productos participantes. El descuento se asigna de forma progresiva conforme a la frecuencia de compra dentro del periodo establecido. El descuento máximo se otorga con la 4ª compra. Para conservar o incrementar el nivel de descuento, las compras deberán realizarse dentro de los 35 días posteriores a la compra anterior; en caso contrario, el beneficio se reiniciará al nivel inicial (primera compra). Los descuentos, vigencias y beneficios pueden variar según el historial de compra del cliente. No acumulable con otras promociones. La contabilización de compras acumuladas comienza a partir del lanzamiento de este programa de adherencia; no incluye compras retroactivas. No aplica en devoluciones. Consulta a tu médico. Evita automedicarte.",
