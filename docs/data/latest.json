@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T21:55-06:00",
+ "generado": "2026-12-04T15:32-06:00",
  "zona": "CDMX · Narvarte Oriente",
  "cp": "03023",
  "horizonte_plumas": 4,
@@ -90,6 +90,62 @@
    }
   },
   {
+   "id": "yza:MXYZ_7501082243710",
+   "pharmacy": "yza",
+   "pharmacy_name": "Farmacias YZA",
+   "dose": "2.5",
+   "name": "Mounjaro Tirzepatida 2.5 Mg/0.6 Ml Sol",
+   "url": "https://www.yza.mx/mounjaro-tirzepatida-2.5-mg0.6-ml-sol/MXYZ_7501082243710.html",
+   "sku": "MXYZ_7501082243710",
+   "precio_lista": 6255,
+   "precio_linea": 3515.94,
+   "in_stock": true,
+   "promos": [],
+   "imagenes_promo": [],
+   "imagenes": [
+    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw75e7db36/images/large/7501082243710_1.jpg?sw=1000&sh=1000",
+    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw0f32691d/images/large/7501082243710_2.jpg?sw=1000&sh=1000",
+    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw44eadad9/images/large/7501082243710_3.jpg?sw=1000&sh=1000",
+    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw76a18bae/images/large/7501082243710_4.jpg?sw=1000&sh=1000",
+    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dwdb83a983/images/large/7501082243710_5.jpg?sw=1000&sh=1000"
+   ],
+   "receta": "No indicado en la página",
+   "receta_texto": [],
+   "pagina_bloqueada": false,
+   "valor": {
+    "precio_linea": 3515.94,
+    "precio_hoy": 3515.94,
+    "precio_hoy_pagas": 3515.94,
+    "escenario_hoy": "Precio en línea",
+    "condiciones_hoy": [],
+    "canal_hoy": "En línea",
+    "requiere_cuenta_hoy": false,
+    "promedio_por_pluma": 3515.94,
+    "total_tratamiento": 14063.76,
+    "escenario_tratamiento": "Precio en línea",
+    "condiciones_tratamiento": [],
+    "canal_tratamiento": "En línea",
+    "requiere_cuenta_tratamiento": false,
+    "notas_tratamiento": [],
+    "desglose_tratamiento": [
+     3515.94,
+     3515.94,
+     3515.94,
+     3515.94
+    ],
+    "regalo_valor": 0,
+    "ahorro_vs_linea_pct": 0.0,
+    "limite": null,
+    "msi": null
+   },
+   "receta_checkout": {
+    "pharmacy": "yza",
+    "resultado": "no se pudo abrir el carrito",
+    "evidencia": [],
+    "url_revisada": null
+   }
+  },
+  {
    "id": "sanpablo:000000000070009211",
    "pharmacy": "sanpablo",
    "pharmacy_name": "Farmacias San Pablo",
@@ -147,9 +203,8 @@
    "imagenes": [
     "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/h2d/h4b/84376176820254/Fsp480Wx480H_Fsp800Wx800H_70009211_1k6l1865h.jpg",
     "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/hda/h4b/84376176885790/Fsp275Wx275H_Fsp800Wx800H_70009211_1k6l1865h.jpg",
-    "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/hec/h4e/84376176951326/Fsp100Wx100H_Fsp800Wx800H_70009211_1k6l1865h.jpg",
-    "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/h95/h99/84376177016862/Fsp65Wx65H_Fsp800Wx800H_70009211_1k6l1865h.jpg",
-    "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/h1b/h48/84376176754718/Fsp800Wx800H_70009211_1k6l1865h.jpg"
+    "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/h1b/h48/84376176754718/Fsp800Wx800H_70009211_1k6l1865h.jpg",
+    "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/hec/h4e/84376176951326/Fsp100Wx100H_Fsp800Wx800H_70009211_1k6l1865h.jpg"
    ],
    "receta": "No pidió receta hasta el carrito",
    "receta_texto": [],
@@ -185,6 +240,92 @@
     "resultado": "No pidió receta hasta el carrito",
     "evidencia": [],
     "url_revisada": "https://www.farmaciasanpablo.com.mx/cart"
+   }
+  },
+  {
+   "id": "ahorro:7501082243710",
+   "pharmacy": "ahorro",
+   "pharmacy_name": "Farmacias del Ahorro",
+   "dose": "2.5",
+   "name": "Mounjaro Kwikpen 2.5Mg/0.6Ml 3 ml",
+   "url": "https://www.fahorro.com/mounjaro-kwikpen-2-5mg-0-6ml-3-ml.html",
+   "sku": "7501082243710",
+   "precio_lista": 6310,
+   "precio_linea": 6310,
+   "in_stock": true,
+   "promos": [
+    {
+     "kind": "msi",
+     "label": "3 meses sin intereses",
+     "source": "página",
+     "n": 3,
+     "raw": "$2,103.33 x 3 meses sin intereses"
+    },
+    {
+     "kind": "image_price",
+     "label": "Precio en imagen desde $3,520",
+     "source": "imagen",
+     "price": 3520.0,
+     "raw": "$3,520, $5,920"
+    }
+   ],
+   "imagenes_promo": [
+    {
+     "url": "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
+     "promos": [
+      "Precio en imagen desde $3,520"
+     ],
+     "texto": "HP3466\nmounjaro FLES\ntirzepatida\nSolución\n2.5 mg/0.6 mL\nInyectable\nFórmula:\nCada 0.6 mL contienen:\nTirzepatida\n2.5 mg\nVehículo cl\n0.6 mL\nLa pluma precargada KwikPen9\ncaos\nmultidosis puede entregar\n4 dosis de 0.6 mL.\nul\n¡ne\nCaja con 1 pluma precargada\nKwikPen9 multidosis con 2.4 mL e\ninstructivo anexo.\nAñade ambos\nDOSIS: La que el médico señale.\nVÍA DE ADMINISTRACIÓN:\nprodutos al carrito\nSubcutánea",
+     "thumb": "img/ac955d65abf9.jpg"
+    }
+   ],
+   "imagenes": [
+    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
+    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
+    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_3.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
+    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_2.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
+    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_5.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width="
+   ],
+   "receta": "Menciona receta, pero sin pedir datos",
+   "receta_texto": [],
+   "pagina_bloqueada": false,
+   "valor": {
+    "precio_linea": 6310,
+    "precio_hoy": 3520.0,
+    "precio_hoy_pagas": 3520.0,
+    "escenario_hoy": "Precio en imagen desde $3,520",
+    "condiciones_hoy": [
+     "Promo vista en imagen: revisa condiciones"
+    ],
+    "canal_hoy": "En línea",
+    "requiere_cuenta_hoy": false,
+    "promedio_por_pluma": 3520.0,
+    "total_tratamiento": 14080.0,
+    "escenario_tratamiento": "Precio en imagen desde $3,520",
+    "condiciones_tratamiento": [
+     "Promo vista en imagen: revisa condiciones"
+    ],
+    "canal_tratamiento": "En línea",
+    "requiere_cuenta_tratamiento": false,
+    "notas_tratamiento": [],
+    "desglose_tratamiento": [
+     3520.0,
+     3520.0,
+     3520.0,
+     3520.0
+    ],
+    "regalo_valor": 0,
+    "ahorro_vs_linea_pct": 44.2,
+    "limite": null,
+    "msi": 3
+   },
+   "receta_checkout": {
+    "pharmacy": "ahorro",
+    "resultado": "Menciona receta, pero sin pedir datos",
+    "evidencia": [
+     "Requisitos de recetas"
+    ],
+    "url_revisada": "https://www.fahorro.com/checkout/cart/"
    }
   },
   {
@@ -277,148 +418,6 @@
     "resultado": "No pidió receta hasta el carrito",
     "evidencia": [],
     "url_revisada": "https://www.benavides.com.mx/checkout/cart/"
-   }
-  },
-  {
-   "id": "ahorro:7501082243710",
-   "pharmacy": "ahorro",
-   "pharmacy_name": "Farmacias del Ahorro",
-   "dose": "2.5",
-   "name": "Mounjaro Kwikpen 2.5Mg/0.6Ml 3 ml",
-   "url": "https://www.fahorro.com/mounjaro-kwikpen-2-5mg-0-6ml-3-ml.html",
-   "sku": "7501082243710",
-   "precio_lista": 6310,
-   "precio_linea": 6310,
-   "in_stock": true,
-   "promos": [
-    {
-     "kind": "msi",
-     "label": "3 meses sin intereses",
-     "source": "página",
-     "n": 3,
-     "raw": "$2,103.33 x 3 meses sin intereses"
-    },
-    {
-     "kind": "image_price",
-     "label": "Precio en imagen desde $3,520",
-     "source": "imagen",
-     "price": 3520.0,
-     "raw": "$3,520, $5,920"
-    }
-   ],
-   "imagenes_promo": [
-    {
-     "url": "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
-     "promos": [
-      "Precio en imagen desde $3,520"
-     ],
-     "texto": "HP3466\nmounjaro FLES\ntirzepatida\nSolución\n2.5 mg/0.6 mL\nInyectable\nFórmula:\nCada 0.6 mL contienen:\nTirzepatida\n2.5 mg\nVehículo cl\n0.6 mL\nLa pluma precargada KwikPen9\ncaos\nmultidosis puede entregar\n4 dosis de 0.6 mL.\nul\n¡ne\nCaja con 1 pluma precargada\nKwikPen9 multidosis con 2.4 mL e\ninstructivo anexo.\nAñade ambos\nDOSIS: La que el médico señale.\nVÍA DE ADMINISTRACIÓN:\nprodutos al carrito\nSubcutánea",
-     "thumb": "img/ac955d65abf9.jpg"
-    }
-   ],
-   "imagenes": [
-    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
-    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
-    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_3.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
-    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_2.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
-    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_5.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width="
-   ],
-   "receta": "Menciona receta, pero sin pedir datos",
-   "receta_texto": [],
-   "pagina_bloqueada": false,
-   "valor": {
-    "precio_linea": 6310,
-    "precio_hoy": 3520.0,
-    "precio_hoy_pagas": 3520.0,
-    "escenario_hoy": "Precio en imagen desde $3,520",
-    "condiciones_hoy": [
-     "Promo vista en imagen: revisa condiciones"
-    ],
-    "canal_hoy": "En línea",
-    "requiere_cuenta_hoy": false,
-    "promedio_por_pluma": 3520.0,
-    "total_tratamiento": 14080.0,
-    "escenario_tratamiento": "Precio en imagen desde $3,520",
-    "condiciones_tratamiento": [
-     "Promo vista en imagen: revisa condiciones"
-    ],
-    "canal_tratamiento": "En línea",
-    "requiere_cuenta_tratamiento": false,
-    "notas_tratamiento": [],
-    "desglose_tratamiento": [
-     3520.0,
-     3520.0,
-     3520.0,
-     3520.0
-    ],
-    "regalo_valor": 0,
-    "ahorro_vs_linea_pct": 44.2,
-    "limite": null,
-    "msi": 3
-   },
-   "receta_checkout": {
-    "pharmacy": "ahorro",
-    "resultado": "Menciona receta, pero sin pedir datos",
-    "evidencia": [
-     "Requisitos de recetas"
-    ],
-    "url_revisada": "https://www.fahorro.com/checkout/cart/"
-   }
-  },
-  {
-   "id": "yza:MXYZ_7501082243710",
-   "pharmacy": "yza",
-   "pharmacy_name": "Farmacias YZA",
-   "dose": "2.5",
-   "name": "Mounjaro Tirzepatida 2.5 Mg/0.6 Ml Sol",
-   "url": "https://www.yza.mx/mounjaro-tirzepatida-2.5-mg0.6-ml-sol/MXYZ_7501082243710.html",
-   "sku": "MXYZ_7501082243710",
-   "precio_lista": 6255,
-   "precio_linea": 3753,
-   "in_stock": true,
-   "promos": [],
-   "imagenes_promo": [],
-   "imagenes": [
-    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw75e7db36/images/large/7501082243710_1.jpg?sw=1000&sh=1000",
-    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw0f32691d/images/large/7501082243710_2.jpg?sw=1000&sh=1000",
-    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw44eadad9/images/large/7501082243710_3.jpg?sw=1000&sh=1000",
-    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw76a18bae/images/large/7501082243710_4.jpg?sw=1000&sh=1000",
-    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dwdb83a983/images/large/7501082243710_5.jpg?sw=1000&sh=1000"
-   ],
-   "receta": "No indicado en la página",
-   "receta_texto": [],
-   "pagina_bloqueada": false,
-   "valor": {
-    "precio_linea": 3753,
-    "precio_hoy": 3753,
-    "precio_hoy_pagas": 3753,
-    "escenario_hoy": "Precio en línea",
-    "condiciones_hoy": [],
-    "canal_hoy": "En línea",
-    "requiere_cuenta_hoy": false,
-    "promedio_por_pluma": 3753.0,
-    "total_tratamiento": 15012,
-    "escenario_tratamiento": "Precio en línea",
-    "condiciones_tratamiento": [],
-    "canal_tratamiento": "En línea",
-    "requiere_cuenta_tratamiento": false,
-    "notas_tratamiento": [],
-    "desglose_tratamiento": [
-     3753,
-     3753,
-     3753,
-     3753
-    ],
-    "regalo_valor": 0,
-    "ahorro_vs_linea_pct": 0.0,
-    "limite": null,
-    "msi": null
-   },
-   "receta_checkout": {
-    "pharmacy": "yza",
-    "resultado": "no se pudo abrir el carrito",
-    "evidencia": [],
-    "url_revisada": null
    }
   },
   {
@@ -524,6 +523,120 @@
      "Requisitos de recetas"
     ],
     "url_revisada": "https://www.fahorro.com/checkout/cart/"
+   }
+  },
+  {
+   "id": "sanpablo:000000000070009209",
+   "pharmacy": "sanpablo",
+   "pharmacy_name": "Farmacias San Pablo",
+   "dose": "5",
+   "name": "Mounjaro 5.0 MG 2.4 ML Solución Caja",
+   "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/m---n---o/mounjaro-5-0-mg-2-4-ml-solucion-caja/p/000000000070009209",
+   "sku": "000000000070009209",
+   "precio_lista": 5967,
+   "precio_linea": 5967,
+   "in_stock": true,
+   "promos": [
+    {
+     "kind": "limit",
+     "label": "Límite 2 piezas",
+     "source": "página",
+     "n": 2,
+     "raw": "Válido en máximo 2 piezas cada 30 días y en compras realizadas desde el 05 mayo del 2026."
+    },
+    {
+     "kind": "tiers",
+     "label": "Escalonado por compra: 20% → 25% → 30% → 35%",
+     "source": "página",
+     "tiers": [
+      20.0,
+      25.0,
+      30.0,
+      35.0
+     ],
+     "condition": "Tarjeta Enlace Lilly",
+     "raw": "Comprados juntos frecuentemente\nEnvío GRATIS a toda la República Mexicana. Consulta Términos y Condiciones.\nEste producto es parte del programa de laboratorio \"Enlace Eli-Lilly\", el cual determina la mecánica para proporcionar sus beneficios.\nEn la 4ª compra recibirás hasta un 35% de descuento.\n1ª c"
+    },
+    {
+     "kind": "pct",
+     "label": "20% de descuento (imagen)",
+     "source": "imagen",
+     "pct": 20.0,
+     "raw": "ess\nmounjaro'\ntirzepatida\nSolución\n5 mg/0.6 mL\nInyectable\nFármde\nno mi conre:\nec\nrr)\nSea\no\na rc tu\na pon rr\nom\nExe\ntino maca cord\npi\n08: La que miso ser.\nDEAD\n|\nútirzepatida\nLY\n$4,775\n00\nAhorra MM 20%"
+    }
+   ],
+   "imagenes_promo": [
+    {
+     "url": "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/h4a/h28/84376175575070/Fsp480Wx480H_Fsp800Wx800H_70009209_1k6l1865h.jpg",
+     "promos": [
+      "20% de descuento (imagen)",
+      "Precio en imagen desde $4,775"
+     ],
+     "texto": "ess\nmounjaro'\ntirzepatida\nSolución\n5 mg/0.6 mL\nInyectable\nFármde\nno mi conre:\nec\nrr)\nSea\no\na rc tu\na pon rr\nom\nExe\ntino maca cord\npi\n08: La que miso ser.\nDEAD\n|\nútirzepatida\nLY\n$4,775\n00\nAhorra MM 20%\nr ELI LILLY DA $4,775.09 )",
+     "thumb": "img/03c37cf32cc7.jpg"
+    },
+    {
+     "url": "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/h3a/h25/84376175640606/Fsp275Wx275H_Fsp800Wx800H_70009209_1k6l1865h.jpg",
+     "promos": [
+      "Precio en imagen desde $4,775"
+     ],
+     "texto": "Di ]\nEno\n=>\n=—\n==\n=>\nE\n==.\n==\nEs\nE.\nE\n20% Y\na ELI LILLY 00 o $4,775.00",
+     "thumb": "img/b6cc2d979af6.jpg"
+    },
+    {
+     "url": "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/h0c/h29/84376175509534/Fsp800Wx800H_70009209_1k6l1865h.jpg",
+     "promos": [
+      "20% de descuento (imagen)",
+      "Precio en imagen desde $4,775"
+     ],
+     "texto": "HP3455\nmounjaro'\nEE\ntirzepatida\nSolución\n5 mg/0.6 mL\nInyectable\nFórmula:\nCada 0.6 ml contienen:\nTirzepatida\n5mg\nVehículo cbp\n.. 0.6 ML.\nLa pluma precargada KwikPen*\nmultidosis puede entregar 4 dosis\nde 0.6 mL.\nCaja con 1 pluma precargada\nKwikPen* multidosis con 2.4 mL. e\ninstructivo anexo.\nDOSIS: La que el médico señale.\n'VÍA DE ADMINISTRACIÓN:\nAhorra\n0%\nHP3455\nde\nmounjaro”\n5\ntirzepatida\nSolución\n",
+     "thumb": "img/39a7b2118399.jpg"
+    }
+   ],
+   "imagenes": [
+    "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/h4a/h28/84376175575070/Fsp480Wx480H_Fsp800Wx800H_70009209_1k6l1865h.jpg",
+    "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/h3a/h25/84376175640606/Fsp275Wx275H_Fsp800Wx800H_70009209_1k6l1865h.jpg",
+    "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/h0c/h29/84376175509534/Fsp800Wx800H_70009209_1k6l1865h.jpg",
+    "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/h3b/h22/84376175706142/Fsp100Wx100H_Fsp800Wx800H_70009209_1k6l1865h.jpg"
+   ],
+   "receta": "No pidió receta hasta el carrito",
+   "receta_texto": [],
+   "pagina_bloqueada": false,
+   "valor": {
+    "precio_linea": 5967,
+    "precio_hoy": 4773.6,
+    "precio_hoy_pagas": 4773.6,
+    "escenario_hoy": "20% de descuento (imagen)",
+    "condiciones_hoy": [],
+    "canal_hoy": "En línea",
+    "requiere_cuenta_hoy": false,
+    "promedio_por_pluma": 4326.07,
+    "total_tratamiento": 17304.3,
+    "escenario_tratamiento": "Escalonado por compra: 20% → 25% → 30% → 35%",
+    "condiciones_tratamiento": [
+     "Tarjeta Enlace Lilly"
+    ],
+    "canal_tratamiento": "En línea",
+    "requiere_cuenta_tratamiento": true,
+    "notas_tratamiento": [
+     "Cada compra debe hacerse dentro del plazo que marque la farmacia"
+    ],
+    "desglose_tratamiento": [
+     4773.6,
+     4475.25,
+     4176.9,
+     3878.55
+    ],
+    "regalo_valor": 0,
+    "ahorro_vs_linea_pct": 27.5,
+    "limite": 2,
+    "msi": null
+   },
+   "receta_checkout": {
+    "pharmacy": "sanpablo",
+    "resultado": "No pidió receta hasta el carrito",
+    "evidencia": [],
+    "url_revisada": "https://www.farmaciasanpablo.com.mx/cart"
    }
   },
   {
@@ -637,6 +750,62 @@
    }
   },
   {
+   "id": "yza:MXYZ_7501082243727",
+   "pharmacy": "yza",
+   "pharmacy_name": "Farmacias YZA",
+   "dose": "5",
+   "name": "Mounjaro Tirzepatida 5 Mg/0.6 Ml Sol",
+   "url": "https://www.yza.mx/mounjaro-tirzepatida-5-mg0.6-ml-sol/MXYZ_7501082243727.html",
+   "sku": "MXYZ_7501082243727",
+   "precio_lista": 6233,
+   "precio_linea": 4579.39,
+   "in_stock": true,
+   "promos": [],
+   "imagenes_promo": [],
+   "imagenes": [
+    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw0f0a174f/images/large/7501082243727_1.jpg?sw=1000&sh=1000",
+    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dwdb67e2fb/images/large/7501082243727_2.jpg?sw=1000&sh=1000",
+    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw419ddd21/images/large/7501082243727_3.jpg?sw=1000&sh=1000",
+    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw0ab06dc6/images/large/7501082243727_4.jpg?sw=1000&sh=1000",
+    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dwee137a36/images/large/7501082243727_5.jpg?sw=1000&sh=1000"
+   ],
+   "receta": "No indicado en la página",
+   "receta_texto": [],
+   "pagina_bloqueada": false,
+   "valor": {
+    "precio_linea": 4579.39,
+    "precio_hoy": 4579.39,
+    "precio_hoy_pagas": 4579.39,
+    "escenario_hoy": "Precio en línea",
+    "condiciones_hoy": [],
+    "canal_hoy": "En línea",
+    "requiere_cuenta_hoy": false,
+    "promedio_por_pluma": 4579.39,
+    "total_tratamiento": 18317.56,
+    "escenario_tratamiento": "Precio en línea",
+    "condiciones_tratamiento": [],
+    "canal_tratamiento": "En línea",
+    "requiere_cuenta_tratamiento": false,
+    "notas_tratamiento": [],
+    "desglose_tratamiento": [
+     4579.39,
+     4579.39,
+     4579.39,
+     4579.39
+    ],
+    "regalo_valor": 0,
+    "ahorro_vs_linea_pct": 0.0,
+    "limite": null,
+    "msi": null
+   },
+   "receta_checkout": {
+    "pharmacy": "yza",
+    "resultado": "no se pudo abrir el carrito",
+    "evidencia": [],
+    "url_revisada": null
+   }
+  },
+  {
    "id": "guadalajara:1460714",
    "pharmacy": "guadalajara",
    "pharmacy_name": "Farmacias Guadalajara",
@@ -726,158 +895,6 @@
     "evidencia": [],
     "url_revisada": "https://www.farmaciasguadalajara.com/carrito"
    }
-  },
-  {
-   "id": "sanpablo:000000000070009209",
-   "pharmacy": "sanpablo",
-   "pharmacy_name": "Farmacias San Pablo",
-   "dose": "5",
-   "name": "Mounjaro 5.0 MG 2.4 ML Solución Caja",
-   "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/m---n---o/mounjaro-5-0-mg-2-4-ml-solucion-caja/p/000000000070009209",
-   "sku": "000000000070009209",
-   "precio_lista": 5967,
-   "precio_linea": 5967,
-   "in_stock": true,
-   "promos": [
-    {
-     "kind": "pct",
-     "label": "20% de descuento (imagen)",
-     "source": "imagen",
-     "pct": 20.0,
-     "raw": "ess\nmounjaro'\ntirzepatida\nSolución\n5 mg/0.6 mL\nInyectable\nFármde\nno mi conre:\nec\nrr)\nSea\no\na rc tu\na pon rr\nom\nExe\ntino maca cord\npi\n08: La que miso ser.\nDEAD\n|\nútirzepatida\nLY\n$4,775\n00\nAhorra MM 20%"
-    },
-    {
-     "kind": "image_price",
-     "label": "Precio en imagen desde $4,775",
-     "source": "imagen",
-     "price": 4775.0,
-     "raw": "$4,775"
-    }
-   ],
-   "imagenes_promo": [
-    {
-     "url": "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/h4a/h28/84376175575070/Fsp480Wx480H_Fsp800Wx800H_70009209_1k6l1865h.jpg",
-     "promos": [
-      "20% de descuento (imagen)",
-      "Precio en imagen desde $4,775"
-     ],
-     "texto": "ess\nmounjaro'\ntirzepatida\nSolución\n5 mg/0.6 mL\nInyectable\nFármde\nno mi conre:\nec\nrr)\nSea\no\na rc tu\na pon rr\nom\nExe\ntino maca cord\npi\n08: La que miso ser.\nDEAD\n|\nútirzepatida\nLY\n$4,775\n00\nAhorra MM 20%\nr ELI LILLY DA $4,775.09 )",
-     "thumb": "img/03c37cf32cc7.jpg"
-    },
-    {
-     "url": "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/h3a/h25/84376175640606/Fsp275Wx275H_Fsp800Wx800H_70009209_1k6l1865h.jpg",
-     "promos": [
-      "Precio en imagen desde $4,775"
-     ],
-     "texto": "Di ]\nEno\n=>\n=—\n==\n=>\nE\n==.\n==\nEs\nE.\nE\n20% Y\na ELI LILLY 00 o $4,775.00",
-     "thumb": "img/b6cc2d979af6.jpg"
-    },
-    {
-     "url": "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/h0c/h29/84376175509534/Fsp800Wx800H_70009209_1k6l1865h.jpg",
-     "promos": [
-      "20% de descuento (imagen)",
-      "Precio en imagen desde $4,775"
-     ],
-     "texto": "HP3455\nmounjaro'\nEE\ntirzepatida\nSolución\n5 mg/0.6 mL\nInyectable\nFórmula:\nCada 0.6 ml contienen:\nTirzepatida\n5mg\nVehículo cbp\n.. 0.6 ML.\nLa pluma precargada KwikPen*\nmultidosis puede entregar 4 dosis\nde 0.6 mL.\nCaja con 1 pluma precargada\nKwikPen* multidosis con 2.4 mL. e\ninstructivo anexo.\nDOSIS: La que el médico señale.\n'VÍA DE ADMINISTRACIÓN:\nAhorra\n0%\nHP3455\nde\nmounjaro”\n5\ntirzepatida\nSolución\n",
-     "thumb": "img/39a7b2118399.jpg"
-    }
-   ],
-   "imagenes": [
-    "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/h4a/h28/84376175575070/Fsp480Wx480H_Fsp800Wx800H_70009209_1k6l1865h.jpg",
-    "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/h3a/h25/84376175640606/Fsp275Wx275H_Fsp800Wx800H_70009209_1k6l1865h.jpg",
-    "https://hfprod.farmaciasanpablo.com.mx/sys-master-azureproductimages/h0c/h29/84376175509534/Fsp800Wx800H_70009209_1k6l1865h.jpg"
-   ],
-   "receta": "No pidió receta hasta el carrito",
-   "receta_texto": [],
-   "pagina_bloqueada": false,
-   "valor": {
-    "precio_linea": 5967,
-    "precio_hoy": 4773.6,
-    "precio_hoy_pagas": 4773.6,
-    "escenario_hoy": "20% de descuento (imagen)",
-    "condiciones_hoy": [],
-    "canal_hoy": "En línea",
-    "requiere_cuenta_hoy": false,
-    "promedio_por_pluma": 4773.6,
-    "total_tratamiento": 19094.4,
-    "escenario_tratamiento": "20% de descuento (imagen)",
-    "condiciones_tratamiento": [],
-    "canal_tratamiento": "En línea",
-    "requiere_cuenta_tratamiento": false,
-    "notas_tratamiento": [],
-    "desglose_tratamiento": [
-     4773.6,
-     4773.6,
-     4773.6,
-     4773.6
-    ],
-    "regalo_valor": 0,
-    "ahorro_vs_linea_pct": 20.0,
-    "limite": null,
-    "msi": null
-   },
-   "receta_checkout": {
-    "pharmacy": "sanpablo",
-    "resultado": "No pidió receta hasta el carrito",
-    "evidencia": [],
-    "url_revisada": "https://www.farmaciasanpablo.com.mx/cart"
-   }
-  },
-  {
-   "id": "yza:MXYZ_7501082243727",
-   "pharmacy": "yza",
-   "pharmacy_name": "Farmacias YZA",
-   "dose": "5",
-   "name": "Mounjaro Tirzepatida 5 Mg/0.6 Ml Sol",
-   "url": "https://www.yza.mx/mounjaro-tirzepatida-5-mg0.6-ml-sol/MXYZ_7501082243727.html",
-   "sku": "MXYZ_7501082243727",
-   "precio_lista": 6233,
-   "precio_linea": 4986.4,
-   "in_stock": true,
-   "promos": [],
-   "imagenes_promo": [],
-   "imagenes": [
-    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw0f0a174f/images/large/7501082243727_1.jpg?sw=1000&sh=1000",
-    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dwdb67e2fb/images/large/7501082243727_2.jpg?sw=1000&sh=1000",
-    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw419ddd21/images/large/7501082243727_3.jpg?sw=1000&sh=1000",
-    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw0ab06dc6/images/large/7501082243727_4.jpg?sw=1000&sh=1000",
-    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dwee137a36/images/large/7501082243727_5.jpg?sw=1000&sh=1000"
-   ],
-   "receta": "No indicado en la página",
-   "receta_texto": [],
-   "pagina_bloqueada": false,
-   "valor": {
-    "precio_linea": 4986.4,
-    "precio_hoy": 4986.4,
-    "precio_hoy_pagas": 4986.4,
-    "escenario_hoy": "Precio en línea",
-    "condiciones_hoy": [],
-    "canal_hoy": "En línea",
-    "requiere_cuenta_hoy": false,
-    "promedio_por_pluma": 4986.4,
-    "total_tratamiento": 19945.6,
-    "escenario_tratamiento": "Precio en línea",
-    "condiciones_tratamiento": [],
-    "canal_tratamiento": "En línea",
-    "requiere_cuenta_tratamiento": false,
-    "notas_tratamiento": [],
-    "desglose_tratamiento": [
-     4986.4,
-     4986.4,
-     4986.4,
-     4986.4
-    ],
-    "regalo_valor": 0,
-    "ahorro_vs_linea_pct": 0.0,
-    "limite": null,
-    "msi": null
-   },
-   "receta_checkout": {
-    "pharmacy": "yza",
-    "resultado": "no se pudo abrir el carrito",
-    "evidencia": [],
-    "url_revisada": null
-   }
   }
  ],
  "recomendacion": {
@@ -908,13 +925,13 @@
     "requiere_cuenta": false,
     "receta": "No pidió receta hasta el carrito"
    },
-   "ventaja_vs_segundo": 22.2,
+   "ventaja_vs_segundo": 20.94,
    "ranking": [
     "guadalajara:1460706",
+    "yza:MXYZ_7501082243710",
     "sanpablo:000000000070009211",
-    "benavides:1050874",
     "ahorro:7501082243710",
-    "yza:MXYZ_7501082243710"
+    "benavides:1050874"
    ]
   },
   "5": {
@@ -948,35 +965,17 @@
     "requiere_cuenta": false,
     "receta": "Menciona receta, pero sin pedir datos"
    },
-   "ventaja_vs_segundo": 514.02,
+   "ventaja_vs_segundo": 511.07,
    "ranking": [
     "ahorro:7501082243727",
-    "benavides:1050873",
-    "guadalajara:1460714",
     "sanpablo:000000000070009209",
-    "yza:MXYZ_7501082243727"
+    "benavides:1050873",
+    "yza:MXYZ_7501082243727",
+    "guadalajara:1460714"
    ]
   }
  },
  "banners": [
-  {
-   "pharmacy": "sanpablo",
-   "pharmacy_name": "Farmacias San Pablo",
-   "pagina": "https://www.farmaciasanpablo.com.mx/",
-   "src": "https://cdn-1.assets.spapi.io/a3bd24e6-7174-409c-ab8a-2d16d30cd531.jpg",
-   "link": "",
-   "alt": "Retail Media Slide",
-   "texto": "Desdi\nAhorra\nCon el programa enlace\n0%\n40%\nen\nvenza\nos\nmeros\ness,\nen la 19 compra\neS\nen todas las compras\nObtén 3 o 6 MSI\nE\nmounjaro”\nmounjaro'(J\nmounjaro (JE\nmounjaro”\nmounjaro'\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\nmouifaro”\nEnvío GRATIS*\nSolución\nSolución\nSolución\nSolución\nSolución\ntirtepatida,\n€ Mounjaro\ncoo BBVA\n15 mg/0.S mL.\n12.5 m9/0.6 mL.\n10 mg/0.6 mL.\n5 mg/0.6 mL.\n25%\nSolución\nInyectable\nInyectable\n7.5 mg/0.6 mL.\nInyectable\nInyectable\n25 mg/0SmL\nTirzepatida 2.5 MG\n",
-   "promos": [
-    "6 meses sin intereses",
-    "Vigencia: del 05 de noviembre de 2026 al 30 de junio de 2027",
-    "Escalonado por compra: 20% → 35%"
-   ],
-   "condicion": "Tarjeta Enlace Lilly",
-   "canal": "Solo en sucursal",
-   "hash": "9bbabb9219e6",
-   "thumb": "img/9bbabb9219e6.jpg"
-  },
   {
    "pharmacy": "ahorro",
    "pharmacy_name": "Farmacias del Ahorro",
@@ -992,20 +991,6 @@
    "canal": null,
    "hash": "849c9b4f2e31",
    "thumb": "img/849c9b4f2e31.jpg"
-  },
-  {
-   "pharmacy": "ahorro",
-   "pharmacy_name": "Farmacias del Ahorro",
-   "pagina": "https://www.fahorro.com/",
-   "src": "https://production-media.fahorro.com/media/wysiwyg/Banners_home_GLP_1_1400x480_2_1.jpg",
-   "link": "https://www.fahorro.com/control-de-peso",
-   "alt": "",
-   "texto": "0\nvease\nmouifjaro\" AEREA\nSolución\ntrzepatida\nMEJOR VERSIÓN\nInyectable\n5mg/0.5 ml\nFórmis\nprue\nestá AQUÍ\nmn\nútirzepatida\nmouilaro (CERA\nrra pco\n“olución\n> 025imaldosis\nayectable.\n.S mg/0.6 ml\nAprovecha\nno\ntao\n2 ts\nSemaglutida\n%\nFoundayz” WEE\ne\ny\nunas\ngim\nFonos me comen\nSam\nprecios especiales\nOrforglipron\name\nTableta\ncon tu\nmoneoeno DeL AHomo (2d\nVía do administración: Oral.\ne\ny\nDimite\nda rancho\nAra\n[\nTo queremos. bon.\nE)\nSemaglutida\nmE\npa\nASÓLO\nEl\n$2,900\nFound\nENVÍO GRATIS\nmounjaro Wegovy'\n(ortorg",
-   "promos": [],
-   "condicion": "Monedero de la farmacia",
-   "canal": null,
-   "hash": "855fbe3616d9",
-   "thumb": "img/855fbe3616d9.jpg"
   },
   {
    "pharmacy": "ahorro",
@@ -1124,6 +1109,24 @@
    "canal": null,
    "hash": "c7772192d82e",
    "thumb": "img/c7772192d82e.jpg"
+  },
+  {
+   "pharmacy": "sanpablo",
+   "pharmacy_name": "Farmacias San Pablo",
+   "pagina": "https://www.farmaciasanpablo.com.mx/",
+   "src": "https://cdn-1.assets.spapi.io/a3bd24e6-7174-409c-ab8a-2d16d30cd531.jpg",
+   "link": "",
+   "alt": "Retail Media Slide",
+   "texto": "Desdi\nAhorra\nCon el programa enlace\n0%\n40%\nen\nvenza\nos\nmeros\ness,\nen la 19 compra\neS\nen todas las compras\nObtén 3 o 6 MSI\nE\nmounjaro”\nmounjaro'(J\nmounjaro (JE\nmounjaro”\nmounjaro'\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\nmouifaro”\nEnvío GRATIS*\nSolución\nSolución\nSolución\nSolución\nSolución\ntirtepatida,\n€ Mounjaro\ncoo BBVA\n15 mg/0.S mL.\n12.5 m9/0.6 mL.\n10 mg/0.6 mL.\n5 mg/0.6 mL.\n25%\nSolución\nInyectable\nInyectable\n7.5 mg/0.6 mL.\nInyectable\nInyectable\n25 mg/0SmL\nTirzepatida 2.5 MG\n",
+   "promos": [
+    "6 meses sin intereses",
+    "Vigencia: del 05 de noviembre de 2026 al 30 de junio de 2027",
+    "Escalonado por compra: 20% → 35%"
+   ],
+   "condicion": "Tarjeta Enlace Lilly",
+   "canal": "Solo en sucursal",
+   "hash": "9bbabb9219e6",
+   "thumb": "img/9bbabb9219e6.jpg"
   }
  ],
  "errores": {},
@@ -1145,7 +1148,7 @@
    "id": "benavides-escalonado",
    "nombre": "Benavides · Descuento Escalonado Mounjaro",
    "url": "https://www.benavides.com.mx/terminos-y-condiciones",
-   "verificado": "2026-12-03T21:55-06:00",
+   "verificado": "2026-12-04T15:32-06:00",
    "cambio": false,
    "error": null,
    "texto": "Descuento aplica presentando la tarjeta Benavides Recompensas, limitado a 2 piezas de cualquier presentación al mes (30 días) por cliente. El descuento es intransferible y está ligado a la tarjeta Benavides Recompensas, que recibe la comunicación. Promoción válida con un máximo de 2 piezas por cliente, sin importar la presentación. El límite es total por marca, no por presentación. El descuento se aplicará a las 2 piezas de menor precio. Promoción sujeta a la compra de productos participantes. El descuento se asigna de forma progresiva conforme a la frecuencia de compra dentro del periodo establecido. El descuento máximo se otorga con la 4ª compra. Para conservar o incrementar el nivel de descuento, las compras deberán realizarse dentro de los 35 días posteriores a la compra anterior; en caso contrario, el beneficio se reiniciará al nivel inicial (primera compra). Los descuentos, vigencias y beneficios pueden variar según el historial de compra del cliente. No acumulable con otras promociones. La contabilización de compras acumuladas comienza a partir del lanzamiento de este programa de adherencia; no incluye compras retroactivas. No aplica en devoluciones. Consulta a tu médico. Evita automedicarte.",
