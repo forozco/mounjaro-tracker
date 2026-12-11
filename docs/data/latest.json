@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T00:35-06:00",
+ "generado": "2026-12-11T04:00-06:00",
  "zona": "CDMX · Narvarte Oriente",
  "cp": "03023",
  "horizonte_plumas": 4,
@@ -8,6 +8,79 @@
   "5"
  ],
  "ofertas": [
+  {
+   "id": "ahorro:7501082243710",
+   "pharmacy": "ahorro",
+   "pharmacy_name": "Farmacias del Ahorro",
+   "dose": "2.5",
+   "name": "Mounjaro Kwikpen 2.5Mg/0.6Ml 3 ml",
+   "url": "https://www.fahorro.com/mounjaro-kwikpen-2-5mg-0-6ml-3-ml.html",
+   "sku": "7501082243710",
+   "precio_lista": 6310,
+   "precio_linea": 3520.35,
+   "in_stock": true,
+   "promos": [
+    {
+     "kind": "pct",
+     "label": "44% de descuento",
+     "source": "página",
+     "pct": 44.0,
+     "raw": "44% de descuento"
+    },
+    {
+     "kind": "msi",
+     "label": "3 meses sin intereses",
+     "source": "página",
+     "n": 3,
+     "raw": "$1,173.45 x 3 meses sin intereses"
+    }
+   ],
+   "imagenes_promo": [],
+   "imagenes": [
+    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
+    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
+    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_3.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
+    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_2.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
+    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_5.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width="
+   ],
+   "receta": "Menciona receta, pero sin pedir datos",
+   "receta_texto": [],
+   "pagina_bloqueada": false,
+   "valor": {
+    "precio_linea": 3520.35,
+    "precio_hoy": 1971.4,
+    "precio_hoy_pagas": 1971.4,
+    "escenario_hoy": "44% de descuento",
+    "condiciones_hoy": [],
+    "canal_hoy": "En línea",
+    "requiere_cuenta_hoy": false,
+    "promedio_por_pluma": 1971.4,
+    "total_tratamiento": 7885.6,
+    "escenario_tratamiento": "44% de descuento",
+    "condiciones_tratamiento": [],
+    "canal_tratamiento": "En línea",
+    "requiere_cuenta_tratamiento": false,
+    "notas_tratamiento": [],
+    "desglose_tratamiento": [
+     1971.4,
+     1971.4,
+     1971.4,
+     1971.4
+    ],
+    "regalo_valor": 0,
+    "ahorro_vs_linea_pct": 44.0,
+    "limite": null,
+    "msi": 3
+   },
+   "receta_checkout": {
+    "pharmacy": "ahorro",
+    "resultado": "Menciona receta, pero sin pedir datos",
+    "evidencia": [
+     "Requisitos de recetas"
+    ],
+    "url_revisada": "https://www.fahorro.com/checkout/cart/"
+   }
+  },
   {
    "id": "guadalajara:1460706",
    "pharmacy": "guadalajara",
@@ -337,79 +410,96 @@
    }
   },
   {
-   "id": "ahorro:7501082243710",
+   "id": "ahorro:7501082243727",
    "pharmacy": "ahorro",
    "pharmacy_name": "Farmacias del Ahorro",
-   "dose": "2.5",
-   "name": "Mounjaro Kwikpen 2.5Mg/0.6Ml 3 ml",
-   "url": "https://www.fahorro.com/mounjaro-kwikpen-2-5mg-0-6ml-3-ml.html",
-   "sku": "7501082243710",
-   "precio_lista": 6310,
-   "precio_linea": 6310,
+   "dose": "5",
+   "name": "Mounjaro Kwikpen 5Mg/0.6Ml 3 ml",
+   "url": "https://www.fahorro.com/mounjaro-kwikpen-5mg-0-6ml-3-ml.html",
+   "sku": "7501082243727",
+   "precio_lista": 6075,
+   "precio_linea": 4781.03,
    "in_stock": true,
    "promos": [
+    {
+     "kind": "pct",
+     "label": "21% de descuento",
+     "source": "página",
+     "pct": 21.0,
+     "raw": "21% de descuento"
+    },
     {
      "kind": "msi",
      "label": "3 meses sin intereses",
      "source": "página",
      "n": 3,
-     "raw": "$2,103.33 x 3 meses sin intereses"
+     "raw": "$1,593.68 x 3 meses sin intereses"
     },
     {
-     "kind": "image_price",
-     "label": "Precio en imagen desde $3,520",
+     "kind": "tiers",
+     "label": "Escalonado por compra: 6.5% → 13.5% → 20.2%",
      "source": "imagen",
-     "price": 3520.0,
-     "raw": "$3,520, $5,920"
+     "tiers": [
+      6.5,
+      13.5,
+      20.2
+     ],
+     "raw": "vada Daso te da UN | descuento mavor! | 4% $53,815\" | 7 mera ON $ .08 | Sempra $ 4 y] $ 7 ' | 4 Subcutánea. Léase instructivo anexo. $4,781” ldó 3 Y"
     }
    ],
    "imagenes_promo": [
     {
-     "url": "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
+     "url": "https://production-media.fahorro.com/media/catalog/product/5/_/5_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
      "promos": [
-      "Precio en imagen desde $3,520"
+      "Escalonado por compra: 6.5% → 13.5% → 20.2%"
      ],
-     "texto": "HP3466\nmounjaro FLES\ntirzepatida\nSolución\n2.5 mg/0.6 mL\nInyectable\nFórmula:\nCada 0.6 mL contienen:\nTirzepatida\n2.5 mg\nVehículo cl\n0.6 mL\nLa pluma precargada KwikPen9\ncaos\nmultidosis puede entregar\n4 dosis de 0.6 mL.\nul\n¡ne\nCaja con 1 pluma precargada\nKwikPen9 multidosis con 2.4 mL e\ninstructivo anexo.\nAñade ambos\nDOSIS: La que el médico señale.\nVÍA DE ADMINISTRACIÓN:\nprodutos al carrito\nSubcutánea",
-     "thumb": "img/ac955d65abf9.jpg"
+     "texto": "¡Cada paso te da un\nHP3455\ndescuento mayor!\nmounjaro ER\ntirzepatida\nSolución\n4*\ncompra\n$3,815\"\n5 mg/0.6 mL\nInyectable\nFórmula:\nCada 0.6 mL contienen:\nTirzepatida\n5 mg\nze\"\nVehículo CbP ......... 0.6 mL\ncompra\n$4,137*\nLa pluma precargada KwikPenO\nmultidosis puede entregar 4 dosis\nde 0.6 mL.\nCaja con 1 pluma precargada\n90\nKwikPenO multidosis con 2.4 mL e\ncompra\n$4,471”\ninstructivo anexo.\nDOSIS: La qu",
+     "thumb": "img/a2d5a10364bb.jpg"
+    },
+    {
+     "url": "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243727-2.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
+     "promos": [
+      "4ª compra: $3,815"
+     ],
+     "texto": "HP3455\nmounjaro”\ntirzepatida\nSolución\n5 mg/0.6 mL\nInyectable\nFórmula:\nCada 0.6 mL contienen:\nTirzepatida ...\n5 mg\n0.6 mL\nVehículo cbp\nempecto” ]\nE\nLa pluma precargada KwikPenO\nmultidosis puede entregar 4 dosis\nUltra-Fine”\nma\n|\nde 0.6 mL.\n|\n1)\nCaja con 1 pluma precargada\nKwikPen0 multidosis con 2.4 mL e\na\ninstructivo anexo.\nDOSIS: La que el médico. señale.\nAñade ambos produtos\nVÍA DE ADMINISTRACIÓN",
+     "thumb": "img/c1e5c3f2052b.jpg"
     }
    ],
    "imagenes": [
-    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
-    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
-    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_3.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
-    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_2.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
-    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_5.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width="
+    "https://production-media.fahorro.com/media/catalog/product/5/_/5_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
+    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243727-2.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
+    "https://production-media.fahorro.com/media/catalog/product/0/0/00-mecanica.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
+    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243727.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
+    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243727_3.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
+    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243727_2.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
+    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243727_5.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width="
    ],
    "receta": "Menciona receta, pero sin pedir datos",
    "receta_texto": [],
    "pagina_bloqueada": false,
    "valor": {
-    "precio_linea": 6310,
-    "precio_hoy": 3520.0,
-    "precio_hoy_pagas": 3520.0,
-    "escenario_hoy": "Precio en imagen desde $3,520",
-    "condiciones_hoy": [
-     "Promo vista en imagen: revisa condiciones"
-    ],
+    "precio_linea": 4781.03,
+    "precio_hoy": 3777.01,
+    "precio_hoy_pagas": 3777.01,
+    "escenario_hoy": "21% de descuento",
+    "condiciones_hoy": [],
     "canal_hoy": "En línea",
     "requiere_cuenta_hoy": false,
-    "promedio_por_pluma": 3520.0,
-    "total_tratamiento": 14080.0,
-    "escenario_tratamiento": "Precio en imagen desde $3,520",
-    "condiciones_tratamiento": [
-     "Promo vista en imagen: revisa condiciones"
-    ],
+    "promedio_por_pluma": 3777.01,
+    "total_tratamiento": 15108.04,
+    "escenario_tratamiento": "21% de descuento",
+    "condiciones_tratamiento": [],
     "canal_tratamiento": "En línea",
     "requiere_cuenta_tratamiento": false,
     "notas_tratamiento": [],
     "desglose_tratamiento": [
-     3520.0,
-     3520.0,
-     3520.0,
-     3520.0
+     3777.01,
+     3777.01,
+     3777.01,
+     3777.01
     ],
     "regalo_valor": 0,
-    "ahorro_vs_linea_pct": 44.2,
+    "ahorro_vs_linea_pct": 21.0,
     "limite": null,
     "msi": 3
    },
@@ -507,105 +597,6 @@
     "resultado": "no se pudo abrir el carrito",
     "evidencia": [],
     "url_revisada": null
-   }
-  },
-  {
-   "id": "ahorro:7501082243727",
-   "pharmacy": "ahorro",
-   "pharmacy_name": "Farmacias del Ahorro",
-   "dose": "5",
-   "name": "Mounjaro Kwikpen 5Mg/0.6Ml 3 ml",
-   "url": "https://www.fahorro.com/mounjaro-kwikpen-5mg-0-6ml-3-ml.html",
-   "sku": "7501082243727",
-   "precio_lista": 6075,
-   "precio_linea": 6075,
-   "in_stock": true,
-   "promos": [
-    {
-     "kind": "msi",
-     "label": "3 meses sin intereses",
-     "source": "página",
-     "n": 3,
-     "raw": "$2,025.00 x 3 meses sin intereses"
-    },
-    {
-     "kind": "tiers",
-     "label": "Escalonado por compra: 21.3% → 26.4% → 31.9% → 37.2%",
-     "source": "imagen",
-     "tiers": [
-      21.3,
-      26.4,
-      31.9,
-      37.2
-     ],
-     "raw": "vada Daso te da UN | descuento mavor! | 4% $53,815\" | 7 mera ON $ .08 | Sempra $ 4 y] $ 7 ' | 4 Subcutánea. Léase instructivo anexo. $4,781” ldó 3 Y"
-    }
-   ],
-   "imagenes_promo": [
-    {
-     "url": "https://production-media.fahorro.com/media/catalog/product/5/_/5_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
-     "promos": [
-      "Escalonado por compra: 21.3% → 26.4% → 31.9% → 37.2%"
-     ],
-     "texto": "¡Cada paso te da un\nHP3455\ndescuento mayor!\nmounjaro ER\ntirzepatida\nSolución\n4*\ncompra\n$3,815\"\n5 mg/0.6 mL\nInyectable\nFórmula:\nCada 0.6 mL contienen:\nTirzepatida\n5 mg\nze\"\nVehículo CbP ......... 0.6 mL\ncompra\n$4,137*\nLa pluma precargada KwikPenO\nmultidosis puede entregar 4 dosis\nde 0.6 mL.\nCaja con 1 pluma precargada\n90\nKwikPenO multidosis con 2.4 mL e\ncompra\n$4,471”\ninstructivo anexo.\nDOSIS: La qu",
-     "thumb": "img/a2d5a10364bb.jpg"
-    },
-    {
-     "url": "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243727-2.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
-     "promos": [
-      "4ª compra: $3,815"
-     ],
-     "texto": "HP3455\nmounjaro”\ntirzepatida\nSolución\n5 mg/0.6 mL\nInyectable\nFórmula:\nCada 0.6 mL contienen:\nTirzepatida ...\n5 mg\n0.6 mL\nVehículo cbp\nempecto” ]\nE\nLa pluma precargada KwikPenO\nmultidosis puede entregar 4 dosis\nUltra-Fine”\nma\n|\nde 0.6 mL.\n|\n1)\nCaja con 1 pluma precargada\nKwikPen0 multidosis con 2.4 mL e\na\ninstructivo anexo.\nDOSIS: La que el médico. señale.\nAñade ambos produtos\nVÍA DE ADMINISTRACIÓN",
-     "thumb": "img/c1e5c3f2052b.jpg"
-    }
-   ],
-   "imagenes": [
-    "https://production-media.fahorro.com/media/catalog/product/5/_/5_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
-    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243727-2.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
-    "https://production-media.fahorro.com/media/catalog/product/0/0/00-mecanica.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
-    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243727.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
-    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243727_3.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
-    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243727_2.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=",
-    "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243727_5.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width="
-   ],
-   "receta": "Menciona receta, pero sin pedir datos",
-   "receta_texto": [],
-   "pagina_bloqueada": false,
-   "valor": {
-    "precio_linea": 6075,
-    "precio_hoy": 4781.03,
-    "precio_hoy_pagas": 4781.03,
-    "escenario_hoy": "Escalonado por compra: 21.3% → 26.4% → 31.9% → 37.2%",
-    "condiciones_hoy": [],
-    "canal_hoy": "En línea",
-    "requiere_cuenta_hoy": false,
-    "promedio_por_pluma": 4301.1,
-    "total_tratamiento": 17204.41,
-    "escenario_tratamiento": "Escalonado por compra: 21.3% → 26.4% → 31.9% → 37.2%",
-    "condiciones_tratamiento": [],
-    "canal_tratamiento": "En línea",
-    "requiere_cuenta_tratamiento": false,
-    "notas_tratamiento": [
-     "Cada compra debe hacerse dentro del plazo que marque la farmacia"
-    ],
-    "desglose_tratamiento": [
-     4781.03,
-     4471.2,
-     4137.08,
-     3815.1
-    ],
-    "regalo_valor": 0,
-    "ahorro_vs_linea_pct": 29.2,
-    "limite": null,
-    "msi": 3
-   },
-   "receta_checkout": {
-    "pharmacy": "ahorro",
-    "resultado": "Menciona receta, pero sin pedir datos",
-    "evidencia": [
-     "Requisitos de recetas"
-    ],
-    "url_revisada": "https://www.fahorro.com/checkout/cart/"
    }
   },
   {
@@ -927,75 +918,71 @@
  "recomendacion": {
   "2.5": {
    "hoy": {
-    "id": "guadalajara:1460706",
-    "pharmacy": "guadalajara",
-    "pharmacy_name": "Farmacias Guadalajara",
-    "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/mounjaro-kwikpen-2.5mg-0.6ml-solucion-inyectable-pluma-precargada--2.4-ml.-1460706.html",
-    "precio": 3495,
-    "pagas": 3590,
-    "escenario": "Precio en línea",
+    "id": "ahorro:7501082243710",
+    "pharmacy": "ahorro",
+    "pharmacy_name": "Farmacias del Ahorro",
+    "url": "https://www.fahorro.com/mounjaro-kwikpen-2-5mg-0-6ml-3-ml.html",
+    "precio": 1971.4,
+    "pagas": 1971.4,
+    "escenario": "44% de descuento",
     "condiciones": [],
     "canal": "En línea",
     "requiere_cuenta": false,
-    "receta": "No pidió receta hasta el carrito"
+    "receta": "Menciona receta, pero sin pedir datos"
    },
    "tratamiento": {
-    "id": "guadalajara:1460706",
-    "pharmacy": "guadalajara",
-    "pharmacy_name": "Farmacias Guadalajara",
-    "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/mounjaro-kwikpen-2.5mg-0.6ml-solucion-inyectable-pluma-precargada--2.4-ml.-1460706.html",
-    "precio": 3495.0,
+    "id": "ahorro:7501082243710",
+    "pharmacy": "ahorro",
+    "pharmacy_name": "Farmacias del Ahorro",
+    "url": "https://www.fahorro.com/mounjaro-kwikpen-2-5mg-0-6ml-3-ml.html",
+    "precio": 1971.4,
     "pagas": null,
-    "escenario": "Precio en línea",
+    "escenario": "44% de descuento",
     "condiciones": [],
     "canal": "En línea",
     "requiere_cuenta": false,
-    "receta": "No pidió receta hasta el carrito"
+    "receta": "Menciona receta, pero sin pedir datos"
    },
-   "ventaja_vs_segundo": 20.94,
+   "ventaja_vs_segundo": 1523.6,
    "ranking": [
+    "ahorro:7501082243710",
     "guadalajara:1460706",
     "yza:MXYZ_7501082243710",
     "sanpablo:000000000070009211",
-    "benavides:1050874",
-    "ahorro:7501082243710"
+    "benavides:1050874"
    ]
   },
   "5": {
    "hoy": {
-    "id": "yza:MXYZ_7501082243727",
-    "pharmacy": "yza",
-    "pharmacy_name": "Farmacias YZA",
-    "url": "https://www.yza.mx/mounjaro-tirzepatida-5-mg0.6-ml-sol/MXYZ_7501082243727.html",
-    "precio": 4579.1,
-    "pagas": 4579.1,
-    "escenario": "Escalonado por compra: 7.1% → 14.2% → 21.3%",
-    "condiciones": [
-     "Tarjeta Cuídate Mucho (YZA)"
-    ],
-    "canal": "Solo en sucursal",
-    "requiere_cuenta": true,
-    "receta": "No indicado en la página"
+    "id": "ahorro:7501082243727",
+    "pharmacy": "ahorro",
+    "pharmacy_name": "Farmacias del Ahorro",
+    "url": "https://www.fahorro.com/mounjaro-kwikpen-5mg-0-6ml-3-ml.html",
+    "precio": 3777.01,
+    "pagas": 3777.01,
+    "escenario": "21% de descuento",
+    "condiciones": [],
+    "canal": "En línea",
+    "requiere_cuenta": false,
+    "receta": "Menciona receta, pero sin pedir datos"
    },
    "tratamiento": {
-    "id": "yza:MXYZ_7501082243727",
-    "pharmacy": "yza",
-    "pharmacy_name": "Farmacias YZA",
-    "url": "https://www.yza.mx/mounjaro-tirzepatida-5-mg0.6-ml-sol/MXYZ_7501082243727.html",
-    "precio": 4141.64,
+    "id": "ahorro:7501082243727",
+    "pharmacy": "ahorro",
+    "pharmacy_name": "Farmacias del Ahorro",
+    "url": "https://www.fahorro.com/mounjaro-kwikpen-5mg-0-6ml-3-ml.html",
+    "precio": 3777.01,
     "pagas": null,
-    "escenario": "Escalonado por compra: 7.1% → 14.2% → 21.3%",
-    "condiciones": [
-     "Tarjeta Cuídate Mucho (YZA)"
-    ],
-    "canal": "Solo en sucursal",
-    "requiere_cuenta": true,
-    "receta": "No indicado en la página"
+    "escenario": "21% de descuento",
+    "condiciones": [],
+    "canal": "En línea",
+    "requiere_cuenta": false,
+    "receta": "Menciona receta, pero sin pedir datos"
    },
-   "ventaja_vs_segundo": 159.46,
+   "ventaja_vs_segundo": 364.63,
    "ranking": [
-    "yza:MXYZ_7501082243727",
     "ahorro:7501082243727",
+    "yza:MXYZ_7501082243727",
     "sanpablo:000000000070009209",
     "benavides:1050873",
     "guadalajara:1460714"
@@ -1003,23 +990,6 @@
   }
  },
  "banners": [
-  {
-   "pharmacy": "yza",
-   "pharmacy_name": "Farmacias YZA",
-   "pagina": "https://www.yza.mx/",
-   "src": "https://www.yza.mx/on/demandware.static/-/Sites-YzaMexico-Library/default/dw64e87f79/images/homepage/hero-carousel/Mounjaro_BannerWeb.png",
-   "link": "https://www.yza.mx/promociones-farmacias-yza/especiales-mounjaro/",
-   "alt": "Encuentra Mounjaro en Farmacias YZA.",
-   "texto": "Verte y\na)\nsas\npes\nMl 7,727 |\nea\nsentirte\nmounjart\nounjaro'«2ERES\ntirzepatida\nmounjaro' (ERE\nmounjaro'\nmounjaro GUERN\ntirzepatida\nmounjaro' (PEE\ntirzepatida\nSolución\ntirzepatida\nSolución\nSolución\ntirzepatida\nSolución\nSolución\ntirzepatida\nSolución\n2.5 mg/0.6 ml.\n5 mg/0.6 mL.\n7.5 mg/0.6 mL.\n10 mg/0.6 mL\n125 mg/0.6 mL\n15 mg/0.6 mL.\nyN\nES\nInyectable\nInyectable\nInyectable\nInyectable\nInyectable\nInyectable\ne\n29\ná\n20d mi conter:\nadaO me comen:\nCasa0I mi contener:\nCnón 08 ml corten:\nra nm\nE\nSesa ml contr",
-   "promos": [
-    "Vigencia: del 1 al 31 de diciembre 2026",
-    "40% de descuento (imagen)"
-   ],
-   "condicion": null,
-   "canal": null,
-   "hash": "960c045ad788",
-   "thumb": "img/960c045ad788.jpg"
-  },
   {
    "pharmacy": "ahorro",
    "pharmacy_name": "Farmacias del Ahorro",
@@ -1190,6 +1160,23 @@
    "canal": "En línea y app",
    "hash": "2bdd9b726c7a",
    "thumb": "img/2bdd9b726c7a.jpg"
+  },
+  {
+   "pharmacy": "yza",
+   "pharmacy_name": "Farmacias YZA",
+   "pagina": "https://www.yza.mx/",
+   "src": "https://www.yza.mx/on/demandware.static/-/Sites-YzaMexico-Library/default/dw64e87f79/images/homepage/hero-carousel/Mounjaro_BannerWeb.png",
+   "link": "https://www.yza.mx/promociones-farmacias-yza/especiales-mounjaro/",
+   "alt": "Encuentra Mounjaro en Farmacias YZA.",
+   "texto": "Verte y\na)\nsas\npes\nMl 7,727 |\nea\nsentirte\nmounjart\nounjaro'«2ERES\ntirzepatida\nmounjaro' (ERE\nmounjaro'\nmounjaro GUERN\ntirzepatida\nmounjaro' (PEE\ntirzepatida\nSolución\ntirzepatida\nSolución\nSolución\ntirzepatida\nSolución\nSolución\ntirzepatida\nSolución\n2.5 mg/0.6 ml.\n5 mg/0.6 mL.\n7.5 mg/0.6 mL.\n10 mg/0.6 mL\n125 mg/0.6 mL\n15 mg/0.6 mL.\nyN\nES\nInyectable\nInyectable\nInyectable\nInyectable\nInyectable\nInyectable\ne\n29\ná\n20d mi conter:\nadaO me comen:\nCasa0I mi contener:\nCnón 08 ml corten:\nra nm\nE\nSesa ml contr",
+   "promos": [
+    "Vigencia: del 1 al 31 de diciembre 2026",
+    "40% de descuento (imagen)"
+   ],
+   "condicion": null,
+   "canal": null,
+   "hash": "960c045ad788",
+   "thumb": "img/960c045ad788.jpg"
   }
  ],
  "errores": {},
@@ -1211,7 +1198,7 @@
    "id": "benavides-escalonado",
    "nombre": "Benavides · Descuento Escalonado Mounjaro",
    "url": "https://www.benavides.com.mx/terminos-y-condiciones",
-   "verificado": "2026-12-11T00:35-06:00",
+   "verificado": "2026-12-11T04:00-06:00",
    "cambio": false,
    "error": null,
    "texto": "Descuento aplica presentando la tarjeta Benavides Recompensas, limitado a 2 piezas de cualquier presentación al mes (30 días) por cliente. El descuento es intransferible y está ligado a la tarjeta Benavides Recompensas, que recibe la comunicación. Promoción válida con un máximo de 2 piezas por cliente, sin importar la presentación. El límite es total por marca, no por presentación. El descuento se aplicará a las 2 piezas de menor precio. Promoción sujeta a la compra de productos participantes. El descuento se asigna de forma progresiva conforme a la frecuencia de compra dentro del periodo establecido. El descuento máximo se otorga con la 4ª compra. Para conservar o incrementar el nivel de descuento, las compras deberán realizarse dentro de los 35 días posteriores a la compra anterior; en caso contrario, el beneficio se reiniciará al nivel inicial (primera compra). Los descuentos, vigencias y beneficios pueden variar según el historial de compra del cliente. No acumulable con otras promociones. La contabilización de compras acumuladas comienza a partir del lanzamiento de este programa de adherencia; no incluye compras retroactivas. No aplica en devoluciones. Consulta a tu médico. Evita automedicarte.",
