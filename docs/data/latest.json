@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T00:39-06:00",
+ "generado": "2026-12-12T04:28-06:00",
  "zona": "CDMX · Narvarte Oriente",
  "cp": "03023",
  "horizonte_plumas": 4,
@@ -991,23 +991,6 @@
  },
  "banners": [
   {
-   "pharmacy": "yza",
-   "pharmacy_name": "Farmacias YZA",
-   "pagina": "https://www.yza.mx/",
-   "src": "https://www.yza.mx/on/demandware.static/-/Sites-YzaMexico-Library/default/dw64e87f79/images/homepage/hero-carousel/Mounjaro_BannerWeb.png",
-   "link": "https://www.yza.mx/promociones-farmacias-yza/especiales-mounjaro/",
-   "alt": "Encuentra Mounjaro en Farmacias YZA.",
-   "texto": "Verte y\na)\nsas\npes\nMl 7,727 |\nea\nsentirte\nmounjart\nounjaro'«2ERES\ntirzepatida\nmounjaro' (ERE\nmounjaro'\nmounjaro GUERN\ntirzepatida\nmounjaro' (PEE\ntirzepatida\nSolución\ntirzepatida\nSolución\nSolución\ntirzepatida\nSolución\nSolución\ntirzepatida\nSolución\n2.5 mg/0.6 ml.\n5 mg/0.6 mL.\n7.5 mg/0.6 mL.\n10 mg/0.6 mL\n125 mg/0.6 mL\n15 mg/0.6 mL.\nyN\nES\nInyectable\nInyectable\nInyectable\nInyectable\nInyectable\nInyectable\ne\n29\ná\n20d mi conter:\nadaO me comen:\nCasa0I mi contener:\nCnón 08 ml corten:\nra nm\nE\nSesa ml contr",
-   "promos": [
-    "Vigencia: del 1 al 31 de diciembre 2026",
-    "40% de descuento (imagen)"
-   ],
-   "condicion": null,
-   "canal": null,
-   "hash": "960c045ad788",
-   "thumb": "img/960c045ad788.jpg"
-  },
-  {
    "pharmacy": "sanpablo",
    "pharmacy_name": "Farmacias San Pablo",
    "pagina": "https://www.farmaciasanpablo.com.mx/",
@@ -1177,6 +1160,23 @@
    "canal": null,
    "hash": "d855af593306",
    "thumb": "img/d855af593306.jpg"
+  },
+  {
+   "pharmacy": "yza",
+   "pharmacy_name": "Farmacias YZA",
+   "pagina": "https://www.yza.mx/",
+   "src": "https://www.yza.mx/on/demandware.static/-/Sites-YzaMexico-Library/default/dw64e87f79/images/homepage/hero-carousel/Mounjaro_BannerWeb.png",
+   "link": "https://www.yza.mx/promociones-farmacias-yza/especiales-mounjaro/",
+   "alt": "Encuentra Mounjaro en Farmacias YZA.",
+   "texto": "Verte y\na)\nsas\npes\nMl 7,727 |\nea\nsentirte\nmounjart\nounjaro'«2ERES\ntirzepatida\nmounjaro' (ERE\nmounjaro'\nmounjaro GUERN\ntirzepatida\nmounjaro' (PEE\ntirzepatida\nSolución\ntirzepatida\nSolución\nSolución\ntirzepatida\nSolución\nSolución\ntirzepatida\nSolución\n2.5 mg/0.6 ml.\n5 mg/0.6 mL.\n7.5 mg/0.6 mL.\n10 mg/0.6 mL\n125 mg/0.6 mL\n15 mg/0.6 mL.\nyN\nES\nInyectable\nInyectable\nInyectable\nInyectable\nInyectable\nInyectable\ne\n29\ná\n20d mi conter:\nadaO me comen:\nCasa0I mi contener:\nCnón 08 ml corten:\nra nm\nE\nSesa ml contr",
+   "promos": [
+    "Vigencia: del 1 al 31 de diciembre 2026",
+    "40% de descuento (imagen)"
+   ],
+   "condicion": null,
+   "canal": null,
+   "hash": "960c045ad788",
+   "thumb": "img/960c045ad788.jpg"
   }
  ],
  "errores": {},
@@ -1198,7 +1198,7 @@
    "id": "benavides-escalonado",
    "nombre": "Benavides · Descuento Escalonado Mounjaro",
    "url": "https://www.benavides.com.mx/terminos-y-condiciones",
-   "verificado": "2026-12-12T00:39-06:00",
+   "verificado": "2026-12-12T04:28-06:00",
    "cambio": false,
    "error": null,
    "texto": "Descuento aplica presentando la tarjeta Benavides Recompensas, limitado a 2 piezas de cualquier presentación al mes (30 días) por cliente. El descuento es intransferible y está ligado a la tarjeta Benavides Recompensas, que recibe la comunicación. Promoción válida con un máximo de 2 piezas por cliente, sin importar la presentación. El límite es total por marca, no por presentación. El descuento se aplicará a las 2 piezas de menor precio. Promoción sujeta a la compra de productos participantes. El descuento se asigna de forma progresiva conforme a la frecuencia de compra dentro del periodo establecido. El descuento máximo se otorga con la 4ª compra. Para conservar o incrementar el nivel de descuento, las compras deberán realizarse dentro de los 35 días posteriores a la compra anterior; en caso contrario, el beneficio se reiniciará al nivel inicial (primera compra). Los descuentos, vigencias y beneficios pueden variar según el historial de compra del cliente. No acumulable con otras promociones. La contabilización de compras acumuladas comienza a partir del lanzamiento de este programa de adherencia; no incluye compras retroactivas. No aplica en devoluciones. Consulta a tu médico. Evita automedicarte.",
