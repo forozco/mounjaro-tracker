@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T03:05-06:00",
+ "generado": "2026-12-18T12:08-06:00",
  "zona": "CDMX · Narvarte Oriente",
  "cp": "03023",
  "horizonte_plumas": 4,
@@ -221,6 +221,98 @@
    }
   },
   {
+   "id": "benavides:1050874",
+   "pharmacy": "benavides",
+   "pharmacy_name": "Farmacias Benavides",
+   "dose": "2.5",
+   "name": "2.5 mg Tirzepatida/0.6 ml Solución",
+   "url": "https://www.benavides.com.mx/mounjaro-2-5-mg-tirzepatida-0-6-ml-solucion-1-jeringa-prellenada",
+   "sku": "1050874",
+   "precio_lista": 5860,
+   "precio_linea": 5860,
+   "in_stock": true,
+   "promos": [
+    {
+     "kind": "msi",
+     "label": "3 meses sin intereses",
+     "source": "página",
+     "n": 3,
+     "raw": "Envíos GRATIS + 3MSI compra mín. $1,000 pesos"
+    },
+    {
+     "kind": "pct",
+     "label": "40% de descuento",
+     "source": "página",
+     "pct": 40.0,
+     "condition": "Tarjeta de lealtad de la farmacia",
+     "raw": "40% de desc"
+    },
+    {
+     "kind": "image_price",
+     "label": "Precio en imagen desde $3,520",
+     "source": "imagen",
+     "price": 3520.0,
+     "condition": "Tarjeta Benavides Recompensas",
+     "canal": "En línea/app (por confirmar en la imagen)",
+     "raw": "$3,520"
+    }
+   ],
+   "imagenes_promo": [
+    {
+     "url": "https://www.benavides.com.mx/media/catalog/product/2/0/20260626_1050874.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=",
+     "promos": [
+      "Precio en imagen desde $3,520"
+     ],
+     "texto": "Con Benavides Recompensas\n53,520\n¡NUEVO!\nIES\nrecompensas\nObtén hasta S50 en cupones\nHP3466\nmounjaro AS\ntirzepatida\nSolución\n2.5 mg/0.6 mL\nInyectable\nFórmula:\nCada 0.6 mL contienen:\nTirzepatida ............ 2.5 mg\nVehículo CDp ......... 0.6 mL\nLa pluma precargada KwikPenO\nmultidosis puede entregar\n4 dosis de 0.6 mL.\nCaja con 1 pluma precargada\nKwikPen* multidosis con 2.4 mL e\ninstructivo anexo.\nDOS",
+     "thumb": "img/2d1c8d5bdd54.jpg"
+    }
+   ],
+   "imagenes": [
+    "https://www.benavides.com.mx/media/catalog/product/2/0/20260626_1050874.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width="
+   ],
+   "receta": "No pidió receta hasta el carrito",
+   "receta_texto": [
+    "Farmacia Receta No Obligatoria"
+   ],
+   "pagina_bloqueada": false,
+   "valor": {
+    "precio_linea": 5860,
+    "precio_hoy": 3516.0,
+    "precio_hoy_pagas": 3516.0,
+    "escenario_hoy": "40% de descuento",
+    "condiciones_hoy": [
+     "Tarjeta de lealtad de la farmacia"
+    ],
+    "canal_hoy": "En línea",
+    "requiere_cuenta_hoy": true,
+    "promedio_por_pluma": 3516.0,
+    "total_tratamiento": 14064.0,
+    "escenario_tratamiento": "40% de descuento",
+    "condiciones_tratamiento": [
+     "Tarjeta de lealtad de la farmacia"
+    ],
+    "canal_tratamiento": "En línea",
+    "requiere_cuenta_tratamiento": true,
+    "notas_tratamiento": [],
+    "desglose_tratamiento": [
+     3516.0,
+     3516.0,
+     3516.0,
+     3516.0
+    ],
+    "regalo_valor": 0,
+    "ahorro_vs_linea_pct": 40.0,
+    "limite": null,
+    "msi": 3
+   },
+   "receta_checkout": {
+    "pharmacy": "benavides",
+    "resultado": "No pidió receta hasta el carrito",
+    "evidencia": [],
+    "url_revisada": "https://www.benavides.com.mx/checkout/cart/"
+   }
+  },
+  {
    "id": "sanpablo:000000000070009211",
    "pharmacy": "sanpablo",
    "pharmacy_name": "Farmacias San Pablo",
@@ -315,98 +407,6 @@
     "resultado": "No pidió receta hasta el carrito",
     "evidencia": [],
     "url_revisada": "https://www.farmaciasanpablo.com.mx/cart"
-   }
-  },
-  {
-   "id": "benavides:1050874",
-   "pharmacy": "benavides",
-   "pharmacy_name": "Farmacias Benavides",
-   "dose": "2.5",
-   "name": "2.5 mg Tirzepatida/0.6 ml Solución",
-   "url": "https://www.benavides.com.mx/mounjaro-2-5-mg-tirzepatida-0-6-ml-solucion-1-jeringa-prellenada",
-   "sku": "1050874",
-   "precio_lista": 5867,
-   "precio_linea": 5867,
-   "in_stock": true,
-   "promos": [
-    {
-     "kind": "msi",
-     "label": "3 meses sin intereses",
-     "source": "página",
-     "n": 3,
-     "raw": "Envíos GRATIS + 3MSI compra mín. $1,000 pesos"
-    },
-    {
-     "kind": "pct",
-     "label": "40% de descuento",
-     "source": "página",
-     "pct": 40.0,
-     "condition": "Tarjeta de lealtad de la farmacia",
-     "raw": "40% de desc"
-    },
-    {
-     "kind": "image_price",
-     "label": "Precio en imagen desde $3,520",
-     "source": "imagen",
-     "price": 3520.0,
-     "condition": "Tarjeta Benavides Recompensas",
-     "canal": "En línea/app (por confirmar en la imagen)",
-     "raw": "$3,520"
-    }
-   ],
-   "imagenes_promo": [
-    {
-     "url": "https://www.benavides.com.mx/media/catalog/product/2/0/20260626_1050874.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=",
-     "promos": [
-      "Precio en imagen desde $3,520"
-     ],
-     "texto": "Con Benavides Recompensas\n53,520\n¡NUEVO!\nIES\nrecompensas\nObtén hasta S50 en cupones\nHP3466\nmounjaro AS\ntirzepatida\nSolución\n2.5 mg/0.6 mL\nInyectable\nFórmula:\nCada 0.6 mL contienen:\nTirzepatida ............ 2.5 mg\nVehículo CDp ......... 0.6 mL\nLa pluma precargada KwikPenO\nmultidosis puede entregar\n4 dosis de 0.6 mL.\nCaja con 1 pluma precargada\nKwikPen* multidosis con 2.4 mL e\ninstructivo anexo.\nDOS",
-     "thumb": "img/2d1c8d5bdd54.jpg"
-    }
-   ],
-   "imagenes": [
-    "https://www.benavides.com.mx/media/catalog/product/2/0/20260626_1050874.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width="
-   ],
-   "receta": "No pidió receta hasta el carrito",
-   "receta_texto": [
-    "Farmacia Receta No Obligatoria"
-   ],
-   "pagina_bloqueada": false,
-   "valor": {
-    "precio_linea": 5867,
-    "precio_hoy": 3520.0,
-    "precio_hoy_pagas": 3520.0,
-    "escenario_hoy": "Precio en imagen desde $3,520",
-    "condiciones_hoy": [
-     "Tarjeta Benavides Recompensas"
-    ],
-    "canal_hoy": "En línea/app (por confirmar en la imagen)",
-    "requiere_cuenta_hoy": true,
-    "promedio_por_pluma": 3520.0,
-    "total_tratamiento": 14080.0,
-    "escenario_tratamiento": "Precio en imagen desde $3,520",
-    "condiciones_tratamiento": [
-     "Tarjeta Benavides Recompensas"
-    ],
-    "canal_tratamiento": "En línea/app (por confirmar en la imagen)",
-    "requiere_cuenta_tratamiento": true,
-    "notas_tratamiento": [],
-    "desglose_tratamiento": [
-     3520.0,
-     3520.0,
-     3520.0,
-     3520.0
-    ],
-    "regalo_valor": 0,
-    "ahorro_vs_linea_pct": 40.0,
-    "limite": null,
-    "msi": 3
-   },
-   "receta_checkout": {
-    "pharmacy": "benavides",
-    "resultado": "No pidió receta hasta el carrito",
-    "evidencia": [],
-    "url_revisada": "https://www.benavides.com.mx/checkout/cart/"
    }
   },
   {
@@ -520,18 +520,17 @@
    "name": "Mounjaro Tirzepatida 5 Mg/0.6 Ml Sol",
    "url": "https://www.yza.mx/mounjaro-tirzepatida-5-mg0.6-ml-sol/MXYZ_7501082243727.html",
    "sku": "MXYZ_7501082243727",
-   "precio_lista": 6233,
-   "precio_linea": 4929.06,
+   "precio_lista": 6265,
+   "precio_linea": 4698.75,
    "in_stock": true,
    "promos": [
     {
      "kind": "tiers",
-     "label": "Escalonado por compra: 7.1% → 14.2% → 21.3%",
+     "label": "Escalonado por compra: 10% → 17.4%",
      "source": "imagen",
      "tiers": [
-      7.1,
-      14.2,
-      21.3
+      10.0,
+      17.4
      ],
      "condition": "Tarjeta Cuídate Mucho (YZA)",
      "canal": "Solo en sucursal",
@@ -542,7 +541,7 @@
     {
      "url": "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dwf2943852/images/large/7501082243727_00.jpg?sw=1000&sh=1000",
      "promos": [
-      "Escalonado por compra: 7.1% → 14.2% → 21.3%"
+      "Escalonado por compra: 10% → 17.4%"
      ],
      "texto": "HP3455\n¡Obtén mayor descuento\nen tu próxima compra!\nmounjaro\ntirzepatida\nSolución\n5 mg/0.6 mL\n1ra\nInyectable\ncompra\n:4,929\nCada 0.6 mL contienen:\nFórmula:\nTirzepatida\nVehículo cb]\nre\n0.6 mL\nLa pluma precargada KwikPenO\nmultidosis puede entregar 4 dosis\nde 0.6 mL.\nCaja con 1 pluma precargada\nKwikPenO multidosis con 2.4 mL e\ninstructivo anexo.\nDOSIS: La que el médico señale.\nVÍA DE ADMINISTRACIÓN:\nS",
      "thumb": "img/58741d408032.jpg"
@@ -561,18 +560,18 @@
    "receta_texto": [],
    "pagina_bloqueada": false,
    "valor": {
-    "precio_linea": 4929.06,
-    "precio_hoy": 4579.1,
-    "precio_hoy_pagas": 4579.1,
-    "escenario_hoy": "Escalonado por compra: 7.1% → 14.2% → 21.3%",
+    "precio_linea": 4698.75,
+    "precio_hoy": 4228.88,
+    "precio_hoy_pagas": 4228.88,
+    "escenario_hoy": "Escalonado por compra: 10% → 17.4%",
     "condiciones_hoy": [
      "Tarjeta Cuídate Mucho (YZA)"
     ],
     "canal_hoy": "Solo en sucursal",
     "requiere_cuenta_hoy": true,
-    "promedio_por_pluma": 4141.64,
-    "total_tratamiento": 16566.57,
-    "escenario_tratamiento": "Escalonado por compra: 7.1% → 14.2% → 21.3%",
+    "promedio_por_pluma": 3968.1,
+    "total_tratamiento": 15872.39,
+    "escenario_tratamiento": "Escalonado por compra: 10% → 17.4%",
     "condiciones_tratamiento": [
      "Tarjeta Cuídate Mucho (YZA)"
     ],
@@ -582,13 +581,13 @@
      "Cada compra debe hacerse dentro del plazo que marque la farmacia"
     ],
     "desglose_tratamiento": [
-     4579.1,
-     4229.13,
-     3879.17,
-     3879.17
+     4228.88,
+     3881.17,
+     3881.17,
+     3881.17
     ],
     "regalo_valor": 0,
-    "ahorro_vs_linea_pct": 16.0,
+    "ahorro_vs_linea_pct": 15.5,
     "limite": null,
     "msi": null
    },
@@ -721,8 +720,8 @@
    "name": "5 mg Tirzepatida/0.6 ml Solución",
    "url": "https://www.benavides.com.mx/mounjaro-5-mg-tirzepatida-0-6-ml-solucion-1-jeringa-prellenada",
    "sku": "1050873",
-   "precio_lista": 5969,
-   "precio_linea": 5969,
+   "precio_lista": 5968,
+   "precio_linea": 5968,
    "in_stock": true,
    "promos": [
     {
@@ -750,12 +749,12 @@
     },
     {
      "kind": "tiers",
-     "label": "Escalonado por compra: 20% → 24.9% → 30% → 35%",
+     "label": "Escalonado por compra: 19.9% → 24.9% → 29.9% → 35%",
      "source": "imagen",
      "tiers": [
-      20.0,
+      19.9,
       24.9,
-      30.0,
+      29.9,
       35.0
      ],
      "condition": "Tarjeta Benavides Recompensas",
@@ -769,7 +768,7 @@
      "promos": [
       "Límite 2 piezas",
       "Límite 2 piezas",
-      "Escalonado por compra: 20% → 24.9% → 30% → 35%"
+      "Escalonado por compra: 19.9% → 24.9% → 29.9% → 35%"
      ],
      "texto": "Exclusivo\nbenavides\nrecompensas\nHP3455\ncon\nmg\n—\n0.6 mL\nmounjaro”\ntirzepatida\nSolución\n5 mg/0.6 mL\nTERA COMPRA\nInyectable\n20%\nFórmula:\nCada 0.6 mL contienen:\nTirzepatida\nmoncancnnnas\n5 mg\ncussconos\n0.6 mL\nVehículo cbp\nLa pluma precargada KwikPen9\nmultidosis puede entregar 4 dosis\nde 0.6 mL.\n2DA COMPRA\n25%\nCaja con 1 pluma precargada\nKwikPen0 multidosis con 2.4 mL e\ninstructivo anexo.\nDOSIS: La que ",
      "thumb": "img/26089df0472f.jpg"
@@ -785,18 +784,18 @@
    ],
    "pagina_bloqueada": false,
    "valor": {
-    "precio_linea": 5969,
-    "precio_hoy": 4775.2,
-    "precio_hoy_pagas": 4775.2,
+    "precio_linea": 5968,
+    "precio_hoy": 4774.4,
+    "precio_hoy_pagas": 4774.4,
     "escenario_hoy": "20% de descuento",
     "condiciones_hoy": [
      "Tarjeta de lealtad de la farmacia"
     ],
     "canal_hoy": "En línea",
     "requiere_cuenta_hoy": true,
-    "promedio_por_pluma": 4329.02,
-    "total_tratamiento": 17316.07,
-    "escenario_tratamiento": "Escalonado por compra: 20% → 24.9% → 30% → 35%",
+    "promedio_por_pluma": 4331.28,
+    "total_tratamiento": 17325.11,
+    "escenario_tratamiento": "Escalonado por compra: 19.9% → 24.9% → 29.9% → 35%",
     "condiciones_tratamiento": [
      "Tarjeta Benavides Recompensas"
     ],
@@ -806,13 +805,13 @@
      "Cada compra debe hacerse dentro del plazo que marque la farmacia"
     ],
     "desglose_tratamiento": [
-     4775.2,
-     4482.72,
-     4178.3,
-     3879.85
+     4780.37,
+     4481.97,
+     4183.57,
+     3879.2
     ],
     "regalo_valor": 0,
-    "ahorro_vs_linea_pct": 27.5,
+    "ahorro_vs_linea_pct": 27.4,
     "limite": 2,
     "msi": 3
    },
@@ -948,8 +947,8 @@
     "ahorro:7501082243710",
     "guadalajara:1460706",
     "yza:MXYZ_7501082243710",
-    "sanpablo:000000000070009211",
-    "benavides:1050874"
+    "benavides:1050874",
+    "sanpablo:000000000070009211"
    ]
   },
   "5": {
@@ -979,7 +978,7 @@
     "requiere_cuenta": false,
     "receta": "Menciona receta, pero sin pedir datos"
    },
-   "ventaja_vs_segundo": 364.63,
+   "ventaja_vs_segundo": 191.09,
    "ranking": [
     "ahorro:7501082243727",
     "yza:MXYZ_7501082243727",
@@ -991,20 +990,22 @@
  },
  "banners": [
   {
-   "pharmacy": "yza",
-   "pharmacy_name": "Farmacias YZA",
-   "pagina": "https://www.yza.mx/",
-   "src": "https://www.yza.mx/on/demandware.static/-/Sites-YzaMexico-Library/default/dwe9ac28bb/images/homepage/hero-carousel/CH_Mounjaro_WEB.png",
-   "link": "https://www.yza.mx/promociones-farmacias-yza/especiales-mounjaro/",
-   "alt": "Encuentra Mounjaro en Farmacias YZA.",
-   "texto": "HPo5S\nHP3a66\nHrosa4\nHP943a\nHPo422\nros\nVerte y\nde\nde\nde\nmounjaro' JE\nmounjaro”\nmounjaro'\nmounjaro\" (Y\nmounjaro (PEE\nmounjaro\" (E\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\nsentirte\nSolución\nSolución\nSolución\nSolución\nSolución\nSolución\n5mg/0.6 mL.\n2.5 mg/0.6 mL.\n7.5 mg/0.6 mL\n10 mg/0.6 mL\n12.5 mg/0.6 mL\n15 mg/0.6 mL.\nInyectable\nInyectable\nInyectable\nInyectable\nInyectable\nInyectable\n4\nFórmula:\nFórmula:\nFórmula:\nFórmula:\nFórmula:\nFórmula:\n==\nz\n7\nCada 0. mL contienen:\nCad",
+   "pharmacy": "sanpablo",
+   "pharmacy_name": "Farmacias San Pablo",
+   "pagina": "https://www.farmaciasanpablo.com.mx/",
+   "src": "https://cdn-1.assets.spapi.io/a3bd24e6-7174-409c-ab8a-2d16d30cd531.jpg",
+   "link": "",
+   "alt": "Retail Media Slide",
+   "texto": "Desdi\nAhorra\nCon el programa enlace\n0%\n40%\nen\nvenza\nos\nmeros\ness,\nen la 19 compra\neS\nen todas las compras\nObtén 3 o 6 MSI\nE\nmounjaro”\nmounjaro'(J\nmounjaro (JE\nmounjaro”\nmounjaro'\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\nmouifaro”\nEnvío GRATIS*\nSolución\nSolución\nSolución\nSolución\nSolución\ntirtepatida,\n€ Mounjaro\ncoo BBVA\n15 mg/0.S mL.\n12.5 m9/0.6 mL.\n10 mg/0.6 mL.\n5 mg/0.6 mL.\n25%\nSolución\nInyectable\nInyectable\n7.5 mg/0.6 mL.\nInyectable\nInyectable\n25 mg/0SmL\nTirzepatida 2.5 MG\n",
    "promos": [
-    "10% de descuento (imagen)"
+    "6 meses sin intereses",
+    "Vigencia: del 05 de noviembre de 2026 al 30 de junio de 2027",
+    "Escalonado por compra: 20% → 35%"
    ],
-   "condicion": null,
+   "condicion": "Tarjeta Enlace Lilly",
    "canal": "Solo en sucursal",
-   "hash": "e904f4ed4b9e",
-   "thumb": "img/e904f4ed4b9e.jpg"
+   "hash": "9bbabb9219e6",
+   "thumb": "img/9bbabb9219e6.jpg"
   },
   {
    "pharmacy": "ahorro",
@@ -1144,22 +1145,20 @@
    "thumb": "img/d855af593306.jpg"
   },
   {
-   "pharmacy": "sanpablo",
-   "pharmacy_name": "Farmacias San Pablo",
-   "pagina": "https://www.farmaciasanpablo.com.mx/",
-   "src": "https://cdn-1.assets.spapi.io/a3bd24e6-7174-409c-ab8a-2d16d30cd531.jpg",
-   "link": "",
-   "alt": "Retail Media Slide",
-   "texto": "Desdi\nAhorra\nCon el programa enlace\n0%\n40%\nen\nvenza\nos\nmeros\ness,\nen la 19 compra\neS\nen todas las compras\nObtén 3 o 6 MSI\nE\nmounjaro”\nmounjaro'(J\nmounjaro (JE\nmounjaro”\nmounjaro'\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\nmouifaro”\nEnvío GRATIS*\nSolución\nSolución\nSolución\nSolución\nSolución\ntirtepatida,\n€ Mounjaro\ncoo BBVA\n15 mg/0.S mL.\n12.5 m9/0.6 mL.\n10 mg/0.6 mL.\n5 mg/0.6 mL.\n25%\nSolución\nInyectable\nInyectable\n7.5 mg/0.6 mL.\nInyectable\nInyectable\n25 mg/0SmL\nTirzepatida 2.5 MG\n",
+   "pharmacy": "yza",
+   "pharmacy_name": "Farmacias YZA",
+   "pagina": "https://www.yza.mx/",
+   "src": "https://www.yza.mx/on/demandware.static/-/Sites-YzaMexico-Library/default/dwe9ac28bb/images/homepage/hero-carousel/CH_Mounjaro_WEB.png",
+   "link": "https://www.yza.mx/promociones-farmacias-yza/especiales-mounjaro/",
+   "alt": "Encuentra Mounjaro en Farmacias YZA.",
+   "texto": "HPo5S\nHP3a66\nHrosa4\nHP943a\nHPo422\nros\nVerte y\nde\nde\nde\nmounjaro' JE\nmounjaro”\nmounjaro'\nmounjaro\" (Y\nmounjaro (PEE\nmounjaro\" (E\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\nsentirte\nSolución\nSolución\nSolución\nSolución\nSolución\nSolución\n5mg/0.6 mL.\n2.5 mg/0.6 mL.\n7.5 mg/0.6 mL\n10 mg/0.6 mL\n12.5 mg/0.6 mL\n15 mg/0.6 mL.\nInyectable\nInyectable\nInyectable\nInyectable\nInyectable\nInyectable\n4\nFórmula:\nFórmula:\nFórmula:\nFórmula:\nFórmula:\nFórmula:\n==\nz\n7\nCada 0. mL contienen:\nCad",
    "promos": [
-    "6 meses sin intereses",
-    "Vigencia: del 05 de noviembre de 2026 al 30 de junio de 2027",
-    "Escalonado por compra: 20% → 35%"
+    "10% de descuento (imagen)"
    ],
-   "condicion": "Tarjeta Enlace Lilly",
+   "condicion": null,
    "canal": "Solo en sucursal",
-   "hash": "9bbabb9219e6",
-   "thumb": "img/9bbabb9219e6.jpg"
+   "hash": "e904f4ed4b9e",
+   "thumb": "img/e904f4ed4b9e.jpg"
   }
  ],
  "errores": {},
@@ -1181,7 +1180,7 @@
    "id": "benavides-escalonado",
    "nombre": "Benavides · Descuento Escalonado Mounjaro",
    "url": "https://www.benavides.com.mx/terminos-y-condiciones",
-   "verificado": "2026-12-18T03:05-06:00",
+   "verificado": "2026-12-18T12:08-06:00",
    "cambio": false,
    "error": null,
    "texto": "Descuento aplica presentando la tarjeta Benavides Recompensas, limitado a 2 piezas de cualquier presentación al mes (30 días) por cliente. El descuento es intransferible y está ligado a la tarjeta Benavides Recompensas, que recibe la comunicación. Promoción válida con un máximo de 2 piezas por cliente, sin importar la presentación. El límite es total por marca, no por presentación. El descuento se aplicará a las 2 piezas de menor precio. Promoción sujeta a la compra de productos participantes. El descuento se asigna de forma progresiva conforme a la frecuencia de compra dentro del periodo establecido. El descuento máximo se otorga con la 4ª compra. Para conservar o incrementar el nivel de descuento, las compras deberán realizarse dentro de los 35 días posteriores a la compra anterior; en caso contrario, el beneficio se reiniciará al nivel inicial (primera compra). Los descuentos, vigencias y beneficios pueden variar según el historial de compra del cliente. No acumulable con otras promociones. La contabilización de compras acumuladas comienza a partir del lanzamiento de este programa de adherencia; no incluye compras retroactivas. No aplica en devoluciones. Consulta a tu médico. Evita automedicarte.",
