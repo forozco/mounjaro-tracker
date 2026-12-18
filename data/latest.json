@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T12:08-06:00",
+ "generado": "2026-12-18T17:22-06:00",
  "zona": "CDMX · Narvarte Oriente",
  "cp": "03023",
  "horizonte_plumas": 4,
@@ -526,30 +526,31 @@
    "promos": [
     {
      "kind": "tiers",
-     "label": "Escalonado por compra: 10% → 17.4%",
+     "label": "Escalonado por compra: 3.3% → 10.7% → 18%",
      "source": "imagen",
      "tiers": [
-      10.0,
-      17.4
+      3.3,
+      10.7,
+      18.0
      ],
      "condition": "Tarjeta Cuídate Mucho (YZA)",
      "canal": "Solo en sucursal",
-     "raw": "ES. SEPT en 4 DFOXIMa COMDIa!' | compra $MN 9279 | A 1 YA | 2 54,230 | 4 a , > 3,880 ,"
+     "raw": "25% $4 6599 | compra Frecio TiñÑal 27: “A5A3 | Cimpra Precio final 32% +4,198 Con tu Tarjeta Cuidate Mucho” y | Pata compra Precio final A"
     }
    ],
    "imagenes_promo": [
     {
-     "url": "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dwf2943852/images/large/7501082243727_00.jpg?sw=1000&sh=1000",
+     "url": "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw91f0ff47/images/large/P12/7501082243727_00.jpg?sw=1000&sh=1000",
      "promos": [
-      "Escalonado por compra: 10% → 17.4%"
+      "Escalonado por compra: 3.3% → 10.7% → 18%"
      ],
-     "texto": "HP3455\n¡Obtén mayor descuento\nen tu próxima compra!\nmounjaro\ntirzepatida\nSolución\n5 mg/0.6 mL\n1ra\nInyectable\ncompra\n:4,929\nCada 0.6 mL contienen:\nFórmula:\nTirzepatida\nVehículo cb]\nre\n0.6 mL\nLa pluma precargada KwikPenO\nmultidosis puede entregar 4 dosis\nde 0.6 mL.\nCaja con 1 pluma precargada\nKwikPenO multidosis con 2.4 mL e\ninstructivo anexo.\nDOSIS: La que el médico señale.\nVÍA DE ADMINISTRACIÓN:\nS",
-     "thumb": "img/58741d408032.jpg"
+     "texto": "¡Obtén mayor descuento\nHP3455\nen tu próxima compra!\nque ES\n0.6 mL.\nmounjaro”\nPrecio final\ntirzepatida\nO\nSolución\n5 mg/0.6 mL\n25: 54,699\nInyectable\nFórmula:\nCada 0.6 mL contienen:\nTirzepatida\n5 mg\nVehículo cbp\n6 mL\nLa pluma pre:\nida KwikPen9\nmultidosis puede entregar 4 dosis\nde 0.6 mL.\nCaja con 1 pluma precargada\nKwikPenÚ multidosis con 2.4 mL e\ninstructivo anexo.\nDOSIS: La que el médico señale.\nVÍ",
+     "thumb": "img/3b8c82e89304.jpg"
     }
    ],
    "imagenes": [
-    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dwb136c645/images/large/7501082243727_0.jpg?sw=1000&sh=1000",
-    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dwf2943852/images/large/7501082243727_00.jpg?sw=1000&sh=1000",
+    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw8b3dc39e/images/large/P12/7501082243727_0.jpg?sw=1000&sh=1000",
+    "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw91f0ff47/images/large/P12/7501082243727_00.jpg?sw=1000&sh=1000",
     "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw0f0a174f/images/large/7501082243727_1.jpg?sw=1000&sh=1000",
     "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dwdb67e2fb/images/large/7501082243727_2.jpg?sw=1000&sh=1000",
     "https://www.yza.mx/dw/image/v2/BDPM_PRD/on/demandware.static/-/Sites-masterCatalog_YzaMexico/default/dw419ddd21/images/large/7501082243727_3.jpg?sw=1000&sh=1000",
@@ -561,17 +562,17 @@
    "pagina_bloqueada": false,
    "valor": {
     "precio_linea": 4698.75,
-    "precio_hoy": 4228.88,
-    "precio_hoy_pagas": 4228.88,
-    "escenario_hoy": "Escalonado por compra: 10% → 17.4%",
+    "precio_hoy": 4543.69,
+    "precio_hoy_pagas": 4543.69,
+    "escenario_hoy": "Escalonado por compra: 3.3% → 10.7% → 18%",
     "condiciones_hoy": [
      "Tarjeta Cuídate Mucho (YZA)"
     ],
     "canal_hoy": "Solo en sucursal",
     "requiere_cuenta_hoy": true,
-    "promedio_por_pluma": 3968.1,
-    "total_tratamiento": 15872.39,
-    "escenario_tratamiento": "Escalonado por compra: 10% → 17.4%",
+    "promedio_por_pluma": 4111.41,
+    "total_tratamiento": 16445.63,
+    "escenario_tratamiento": "Escalonado por compra: 3.3% → 10.7% → 18%",
     "condiciones_tratamiento": [
      "Tarjeta Cuídate Mucho (YZA)"
     ],
@@ -581,13 +582,13 @@
      "Cada compra debe hacerse dentro del plazo que marque la farmacia"
     ],
     "desglose_tratamiento": [
-     4228.88,
-     3881.17,
-     3881.17,
-     3881.17
+     4543.69,
+     4195.98,
+     3852.98,
+     3852.98
     ],
     "regalo_valor": 0,
-    "ahorro_vs_linea_pct": 15.5,
+    "ahorro_vs_linea_pct": 12.5,
     "limite": null,
     "msi": null
    },
@@ -978,7 +979,7 @@
     "requiere_cuenta": false,
     "receta": "Menciona receta, pero sin pedir datos"
    },
-   "ventaja_vs_segundo": 191.09,
+   "ventaja_vs_segundo": 334.4,
    "ranking": [
     "ahorro:7501082243727",
     "yza:MXYZ_7501082243727",
@@ -989,24 +990,6 @@
   }
  },
  "banners": [
-  {
-   "pharmacy": "sanpablo",
-   "pharmacy_name": "Farmacias San Pablo",
-   "pagina": "https://www.farmaciasanpablo.com.mx/",
-   "src": "https://cdn-1.assets.spapi.io/a3bd24e6-7174-409c-ab8a-2d16d30cd531.jpg",
-   "link": "",
-   "alt": "Retail Media Slide",
-   "texto": "Desdi\nAhorra\nCon el programa enlace\n0%\n40%\nen\nvenza\nos\nmeros\ness,\nen la 19 compra\neS\nen todas las compras\nObtén 3 o 6 MSI\nE\nmounjaro”\nmounjaro'(J\nmounjaro (JE\nmounjaro”\nmounjaro'\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\nmouifaro”\nEnvío GRATIS*\nSolución\nSolución\nSolución\nSolución\nSolución\ntirtepatida,\n€ Mounjaro\ncoo BBVA\n15 mg/0.S mL.\n12.5 m9/0.6 mL.\n10 mg/0.6 mL.\n5 mg/0.6 mL.\n25%\nSolución\nInyectable\nInyectable\n7.5 mg/0.6 mL.\nInyectable\nInyectable\n25 mg/0SmL\nTirzepatida 2.5 MG\n",
-   "promos": [
-    "6 meses sin intereses",
-    "Vigencia: del 05 de noviembre de 2026 al 30 de junio de 2027",
-    "Escalonado por compra: 20% → 35%"
-   ],
-   "condicion": "Tarjeta Enlace Lilly",
-   "canal": "Solo en sucursal",
-   "hash": "9bbabb9219e6",
-   "thumb": "img/9bbabb9219e6.jpg"
-  },
   {
    "pharmacy": "ahorro",
    "pharmacy_name": "Farmacias del Ahorro",
@@ -1039,110 +1022,22 @@
    "thumb": "img/763202ff61c2.jpg"
   },
   {
-   "pharmacy": "ahorro",
-   "pharmacy_name": "Farmacias del Ahorro",
-   "pagina": "https://www.fahorro.com/control-de-peso/mounjaro.html",
-   "src": "https://production-media.fahorro.com/media/catalog/product/7/5/7501082243710_1_.jpg?optimize=medium&bg-color=255%2C255%2C255&fit=bounds&height=140&width=140&canvas=140%3A140",
-   "link": "https://www.fahorro.com/mounjaro-kwikpen-2-5mg-0-6ml-3-ml.html",
-   "alt": "Mounjaro Kwikpen 2.5Mg/0.6Ml 3 ml",
-   "texto": "HP3466\nmounjaro FLES\ntirzepatida\nSolución\n2.5 mg/0.6 mL\nInyectable\nFórmula:\nCada 0.6 mL contienen:\nTirzepatida\n2.5 mg\nVehículo cl\n0.6 mL\nLa pluma precargada KwikPen9\ncaos\nmultidosis puede entregar\n4 dosis de 0.6 mL.\nul\n¡ne\nCaja con 1 pluma precargada\nKwikPen9 multidosis con 2.4 mL e\ninstructivo anexo.\nAñade ambos\nDOSIS: La que el médico señale.\nVÍA DE ADMINISTRACIÓN:\nprodutos al carrito\nSubcutánea. Léase instructivo\nanexo.\npara aplicar la\npromoción\nInicia sesión para ver y aplicar tu descuento e",
-   "promos": [],
-   "condicion": null,
-   "canal": null,
-   "hash": "ac955d65abf9",
-   "thumb": "img/ac955d65abf9.jpg"
-  },
-  {
-   "pharmacy": "ahorro",
-   "pharmacy_name": "Farmacias del Ahorro",
-   "pagina": "https://www.fahorro.com/control-de-peso/mounjaro.html",
-   "src": "https://production-media.fahorro.com/media/catalog/product/5/_/5_1_.jpg?optimize=medium&bg-color=255%2C255%2C255&fit=bounds&height=140&width=140&canvas=140%3A140",
-   "link": "https://www.fahorro.com/mounjaro-kwikpen-5mg-0-6ml-3-ml.html",
-   "alt": "Mounjaro Kwikpen 5Mg/0.6Ml ",
-   "texto": "¡Cada paso te da un\nHP3455\ndescuento mayor!\nmounjaro ER\ntirzepatida\nSolución\n4*\ncompra\n$3,815\"\n5 mg/0.6 mL\nInyectable\nFórmula:\nCada 0.6 mL contienen:\nTirzepatida\n5 mg\nze\"\nVehículo CbP ......... 0.6 mL\ncompra\n$4,137*\nLa pluma precargada KwikPenO\nmultidosis puede entregar 4 dosis\nde 0.6 mL.\nCaja con 1 pluma precargada\n90\nKwikPenO multidosis con 2.4 mL e\ncompra\n$4,471”\ninstructivo anexo.\nDOSIS: La que el médico señale.\nVÍA DE ADMINISTRACIÓN:\nanexo.\nSubcutánea. Léase instructivo\nqe\n$4,781”\ncompra\nle",
+   "pharmacy": "sanpablo",
+   "pharmacy_name": "Farmacias San Pablo",
+   "pagina": "https://www.farmaciasanpablo.com.mx/",
+   "src": "https://cdn-1.assets.spapi.io/a3bd24e6-7174-409c-ab8a-2d16d30cd531.jpg",
+   "link": "",
+   "alt": "Retail Media Slide",
+   "texto": "Desdi\nAhorra\nCon el programa enlace\n0%\n40%\nen\nvenza\nos\nmeros\ness,\nen la 19 compra\neS\nen todas las compras\nObtén 3 o 6 MSI\nE\nmounjaro”\nmounjaro'(J\nmounjaro (JE\nmounjaro”\nmounjaro'\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\nmouifaro”\nEnvío GRATIS*\nSolución\nSolución\nSolución\nSolución\nSolución\ntirtepatida,\n€ Mounjaro\ncoo BBVA\n15 mg/0.S mL.\n12.5 m9/0.6 mL.\n10 mg/0.6 mL.\n5 mg/0.6 mL.\n25%\nSolución\nInyectable\nInyectable\n7.5 mg/0.6 mL.\nInyectable\nInyectable\n25 mg/0SmL\nTirzepatida 2.5 MG\n",
    "promos": [
-    "4% de descuento (imagen)"
+    "6 meses sin intereses",
+    "Vigencia: del 05 de noviembre de 2026 al 30 de junio de 2027",
+    "Escalonado por compra: 20% → 35%"
    ],
-   "condicion": null,
-   "canal": null,
-   "hash": "a2d5a10364bb",
-   "thumb": "img/a2d5a10364bb.jpg"
-  },
-  {
-   "pharmacy": "ahorro",
-   "pharmacy_name": "Farmacias del Ahorro",
-   "pagina": "https://www.fahorro.com/control-de-peso/mounjaro.html",
-   "src": "https://production-media.fahorro.com/media/catalog/product/p/r/precio-mounjaro-2.5-viales.jpg?optimize=medium&bg-color=255%2C255%2C255&fit=bounds&height=140&width=140&canvas=140%3A140",
-   "link": "https://www.fahorro.com/mounjaro-2-5-mg-0-5-ml.html",
-   "alt": "Mounjaro 2.5 mg/0.5 ml 1 Frasco",
-   "texto": "VL1152\n4\nmounjaro'\ntirzepatida\nSolución\nÑ\nbecta\n(o)\nInyectable\nCaja con frasco ámpula de dosis\núnica.\nSubcutánea.\nVía de administración:\nIngresa el cupón correspondiente\nen tu carrito de compra.\nMOUNJARO35\nA SÓLO\n$1,016:*\nVL1152\nmounjaro'\nJERINGA\ntirzepatida\nSolución\nGRATIS\n(1536)\nbecta”\nInyectable\nIne\nLs pr\nCaja con frasco ámpula de dosis\núnica.\nmm\nSubcutánea.\nVía de administración:\nÉL,\nIngresa el cupón correspondiente\nen tu carrito de compra.\nMOUNJARO35\n-$1,016:%\ne jaro\" a JERINGA GRATIS (1536",
-   "promos": [
-    "Cupón MOUNJARO35"
-   ],
-   "condicion": "Cupón / código",
-   "canal": null,
-   "hash": "fb5b6b6ee770",
-   "thumb": "img/fb5b6b6ee770.jpg"
-  },
-  {
-   "pharmacy": "ahorro",
-   "pharmacy_name": "Farmacias del Ahorro",
-   "pagina": "https://www.fahorro.com/control-de-peso/mounjaro.html",
-   "src": "https://production-media.fahorro.com/media/catalog/product/1/2/12.5_1.jpg?optimize=medium&bg-color=255%2C255%2C255&fit=bounds&height=140&width=140&canvas=140%3A140",
-   "link": "https://www.fahorro.com/mounjaro-kwikpen-12-5mg-0-6ml-3-ml.html",
-   "alt": "Mounjaro Kwikpen 12.5Mg/0.6Ml 3 ml",
-   "texto": "¡Cada paso te da un\nHP3422\ndescuento mayor!\nmounjaro (PEE\ntirzepatida\n=>\nSolución\ncompra\n$6,192:*\n12.5 mg/0.6 mL\nInyectable\npa,\nFórmula:\nCada 0.6 mL contienen:\nera\nTirzepatida\n12.5 mg\nVehículo CbpP ......... 0.6 mL\ncompra\n$6,714**\nLa pluma precargada KwikPen*\nmultidosis puede entregar\n4 dosis de 0.6 mL.\nAAA\nCaja con 1 pluma precargada\nKwikPen9 multidosis con 2.4 mL e\npr\ninstructivo anexo.\ncompra\n$7,256”\nDOSIS: La que el médico señale.\nVÍA DE ADMINISTRACIÓN:\nSubcutánea. Léase instructivo\nanexo.\nq",
-   "promos": [],
-   "condicion": null,
-   "canal": null,
-   "hash": "aab2ff60095d",
-   "thumb": "img/aab2ff60095d.jpg"
-  },
-  {
-   "pharmacy": "ahorro",
-   "pharmacy_name": "Farmacias del Ahorro",
-   "pagina": "https://www.fahorro.com/control-de-peso/mounjaro.html",
-   "src": "https://production-media.fahorro.com/media/catalog/product/7/_/7.5_1.jpg?optimize=medium&bg-color=255%2C255%2C255&fit=bounds&height=140&width=140&canvas=140%3A140",
-   "link": "https://www.fahorro.com/mounjaro-kwikpen-7-5mg-0-6ml-3-ml.html",
-   "alt": "Mounjaro Kwikpen 7.5Mg/0.6Ml 3 ml",
-   "texto": "¡Cada paso te da un\nHP3444\ndescuento mayor!\nmounjaro LES\ntirzepatida\n4*\nSolución\ncompra\n$5,294-*\n7.5 mg/0.6 mL\nInyectable\nS\nFórmula:\nera\nCada 0.6 mL contienen:\nTirzepatida ............ 7.5 mg\ncompra\n$5,740*\nVehículo cbp ......... 0.6 mL\nLa pluma precargada KwikPenO\nmultidosis puede entregar\n4 dosis de 0.6 mL.\nCaja con 1 pluma precargada\n90\nKwikPen* multidosis con 2.4 mL e\ncompra\n$6,204*\ninstructivo anexo.\nDOSIS: La que el médico señale.\nVÍA DE ADMINISTRACIÓN:\nSubcutánea. Léase instructivo\nanexo.",
-   "promos": [
-    "5% de descuento (imagen)"
-   ],
-   "condicion": null,
-   "canal": null,
-   "hash": "2c1ab743da08",
-   "thumb": "img/2c1ab743da08.jpg"
-  },
-  {
-   "pharmacy": "ahorro",
-   "pharmacy_name": "Farmacias del Ahorro",
-   "pagina": "https://www.fahorro.com/control-de-peso/mounjaro.html",
-   "src": "https://production-media.fahorro.com/media/catalog/product/d/i/dise_o_sin_t_tulo_11_.png?optimize=medium&bg-color=255%2C255%2C255&fit=bounds&height=140&width=140&canvas=140%3A140",
-   "link": "https://www.fahorro.com/mounjaro-5-mg-0-5-ml.html",
-   "alt": "Mounjaro 5 mg/0.5 ml 1 Frasco",
-   "texto": "”\nVL1243\n4\nmounjaro'\ntirzepatida\nSolución\norGAd a\n4\n¡\nInyectable\nCaja con frasco ámpula de dosis\núnica.\nVía de administración:\nSubcutánea.\nRECUERDA: ES NECESARIO AÑADIR\nLOS 2 PRODUCTOS AL CARRITO\nCUPÓN:\nOBTENER LA JERINGA GRATIS.\nMOUNJARO42\nA SÓLO\n$51,549.”\nVL1243\nJERINGA\nmounjaro'\nGRATIS\ntirzepatida\nCódigo: (1536)\nSolución\nSKU Jeringa:\n383017491536\nItra-\nno\nInyectable\na\nCaja con frasco ámpula de dosis\n316\n16\núnica.\nVía de administración:\nSubcutánea.\nle,\nRECUERDA: ES NECESARIO AÑADIR\nLOS 2 PRODU",
-   "promos": [
-    "Cupón MOUNJARO42"
-   ],
-   "condicion": "Cupón / código",
-   "canal": null,
-   "hash": "504e38c6e22a",
-   "thumb": "img/504e38c6e22a.jpg"
-  },
-  {
-   "pharmacy": "ahorro",
-   "pharmacy_name": "Farmacias del Ahorro",
-   "pagina": "https://www.fahorro.com/control-de-peso/mounjaro.html",
-   "src": "https://production-media.fahorro.com/media/catalog/product/1/0/10_1.jpg?optimize=medium&bg-color=255%2C255%2C255&fit=bounds&height=140&width=140&canvas=140%3A140",
-   "link": "https://www.fahorro.com/mounjaro-kwikpen-10mg-0-6ml-3-ml.html",
-   "alt": "Mounjaro Kwikpen 10Mg/0.6Ml 3 ml",
-   "texto": "¡Cada paso te da un\ndescuento mayor!\nHP3433\nmounjaro TES\n4*\ntirzepatida\ncompra\n$5,294”*\nSolución\n10 mg/0.6 mL\nInyectable\nFórmula:\nCada 0.6 mL contienen:\na\n3\"\nTirzepatida ............ 10 mg\nVehículo cbp ......... 0.6 mL\ncompra\n$5,740*\nLa pluma precargada KwikPenO\nmultidosis puede entregar 4 dosis\nde 0.6 mL.\nCaja con 1 pluma precargada\nKwikPenO multidosis con 2.4 mL e\nys\ninstructivo anexo.\ncompra\n$6,204*\nDOSIS: La que el médico señale.\nVÍA DE ADMINISTRACIÓN:\nSubcutánea. Léase instructivo\nanexo.\nqe",
-   "promos": [],
-   "condicion": null,
-   "canal": null,
-   "hash": "d855af593306",
-   "thumb": "img/d855af593306.jpg"
+   "condicion": "Tarjeta Enlace Lilly",
+   "canal": "Solo en sucursal",
+   "hash": "9bbabb9219e6",
+   "thumb": "img/9bbabb9219e6.jpg"
   },
   {
    "pharmacy": "yza",
@@ -1180,7 +1075,7 @@
    "id": "benavides-escalonado",
    "nombre": "Benavides · Descuento Escalonado Mounjaro",
    "url": "https://www.benavides.com.mx/terminos-y-condiciones",
-   "verificado": "2026-12-18T12:08-06:00",
+   "verificado": "2026-12-18T17:22-06:00",
    "cambio": false,
    "error": null,
    "texto": "Descuento aplica presentando la tarjeta Benavides Recompensas, limitado a 2 piezas de cualquier presentación al mes (30 días) por cliente. El descuento es intransferible y está ligado a la tarjeta Benavides Recompensas, que recibe la comunicación. Promoción válida con un máximo de 2 piezas por cliente, sin importar la presentación. El límite es total por marca, no por presentación. El descuento se aplicará a las 2 piezas de menor precio. Promoción sujeta a la compra de productos participantes. El descuento se asigna de forma progresiva conforme a la frecuencia de compra dentro del periodo establecido. El descuento máximo se otorga con la 4ª compra. Para conservar o incrementar el nivel de descuento, las compras deberán realizarse dentro de los 35 días posteriores a la compra anterior; en caso contrario, el beneficio se reiniciará al nivel inicial (primera compra). Los descuentos, vigencias y beneficios pueden variar según el historial de compra del cliente. No acumulable con otras promociones. La contabilización de compras acumuladas comienza a partir del lanzamiento de este programa de adherencia; no incluye compras retroactivas. No aplica en devoluciones. Consulta a tu médico. Evita automedicarte.",
