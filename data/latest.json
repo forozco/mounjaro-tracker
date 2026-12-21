@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T17:01-06:00",
+ "generado": "2026-12-21T04:07-06:00",
  "zona": "CDMX · Narvarte Oriente",
  "cp": "03023",
  "horizonte_plumas": 4,
@@ -991,6 +991,39 @@
  },
  "banners": [
   {
+   "pharmacy": "benavides",
+   "pharmacy_name": "Farmacias Benavides",
+   "pagina": "https://www.benavides.com.mx/",
+   "src": "https://www.benavides.com.mx/media/wysiwyg/mounjaro-home-desktop.jpg",
+   "link": "https://www.benavides.com.mx/promociones-eli-mounjaro?utm_source=ecommerce&utm_medium=banner-home-diciembre&utm_campaign=mounjaro&utm_content=comercializado",
+   "alt": "",
+   "texto": "ió\na\nmounjaro'\n0\nSoloión\nmiro Qs]\nfl--\nembácto\nnotre CEA\nj\nSmg/t6m.\nhasta\nE\ndá\nrca\nUltra-Fine'\nSolución\ntirzepatida\nmounjaro'\n2So9ne mL.\nojo E\n' Jirgsena\nteo\nInyect\n15mg/05 mL.\nTSngnsmL\nmounjaro\"\ny obtén más\nici\nmo/0.S mL\n32G\n10\nrecompensas\nMl\n1\nmm\nen todas tus compras\nq\n*Presentando tu tarjeta\nLey\nrocomps\n2.5, 5,7.5, 10, 12.5 y 15 mg/O.6 ml\n2)\nBenavides Recompensas\nGRATIS\npluma precargada KwikPen c/2.4 mL\nAgrégalo al carrito\n1050873 - 1050874 - 1050878 - 1051044\nalido al\ntut\nEvit\n40\nli\nrem\nar e",
+   "promos": [
+    "Límite 2 piezas",
+    "40% de descuento (imagen)"
+   ],
+   "condicion": "Tarjeta Benavides Recompensas",
+   "canal": null,
+   "hash": "669adb112ee3",
+   "thumb": "img/669adb112ee3.jpg"
+  },
+  {
+   "pharmacy": "yza",
+   "pharmacy_name": "Farmacias YZA",
+   "pagina": "https://www.yza.mx/",
+   "src": "https://www.yza.mx/on/demandware.static/-/Sites-YzaMexico-Library/default/dwe9ac28bb/images/homepage/hero-carousel/CH_Mounjaro_WEB.png",
+   "link": "https://www.yza.mx/promociones-farmacias-yza/especiales-mounjaro/",
+   "alt": "Encuentra Mounjaro en Farmacias YZA.",
+   "texto": "HPo5S\nHP3a66\nHrosa4\nHP943a\nHPo422\nros\nVerte y\nde\nde\nde\nmounjaro' JE\nmounjaro”\nmounjaro'\nmounjaro\" (Y\nmounjaro (PEE\nmounjaro\" (E\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\nsentirte\nSolución\nSolución\nSolución\nSolución\nSolución\nSolución\n5mg/0.6 mL.\n2.5 mg/0.6 mL.\n7.5 mg/0.6 mL\n10 mg/0.6 mL\n12.5 mg/0.6 mL\n15 mg/0.6 mL.\nInyectable\nInyectable\nInyectable\nInyectable\nInyectable\nInyectable\n4\nFórmula:\nFórmula:\nFórmula:\nFórmula:\nFórmula:\nFórmula:\n==\nz\n7\nCada 0. mL contienen:\nCad",
+   "promos": [
+    "10% de descuento (imagen)"
+   ],
+   "condicion": null,
+   "canal": "Solo en sucursal",
+   "hash": "e904f4ed4b9e",
+   "thumb": "img/e904f4ed4b9e.jpg"
+  },
+  {
    "pharmacy": "sanpablo",
    "pharmacy_name": "Farmacias San Pablo",
    "pagina": "https://www.farmaciasanpablo.com.mx/",
@@ -1038,22 +1071,6 @@
    "canal": null,
    "hash": "763202ff61c2",
    "thumb": "img/763202ff61c2.jpg"
-  },
-  {
-   "pharmacy": "yza",
-   "pharmacy_name": "Farmacias YZA",
-   "pagina": "https://www.yza.mx/",
-   "src": "https://www.yza.mx/on/demandware.static/-/Sites-YzaMexico-Library/default/dwe9ac28bb/images/homepage/hero-carousel/CH_Mounjaro_WEB.png",
-   "link": "https://www.yza.mx/promociones-farmacias-yza/especiales-mounjaro/",
-   "alt": "Encuentra Mounjaro en Farmacias YZA.",
-   "texto": "HPo5S\nHP3a66\nHrosa4\nHP943a\nHPo422\nros\nVerte y\nde\nde\nde\nmounjaro' JE\nmounjaro”\nmounjaro'\nmounjaro\" (Y\nmounjaro (PEE\nmounjaro\" (E\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\ntirzepatida\nsentirte\nSolución\nSolución\nSolución\nSolución\nSolución\nSolución\n5mg/0.6 mL.\n2.5 mg/0.6 mL.\n7.5 mg/0.6 mL\n10 mg/0.6 mL\n12.5 mg/0.6 mL\n15 mg/0.6 mL.\nInyectable\nInyectable\nInyectable\nInyectable\nInyectable\nInyectable\n4\nFórmula:\nFórmula:\nFórmula:\nFórmula:\nFórmula:\nFórmula:\n==\nz\n7\nCada 0. mL contienen:\nCad",
-   "promos": [
-    "10% de descuento (imagen)"
-   ],
-   "condicion": null,
-   "canal": "Solo en sucursal",
-   "hash": "e904f4ed4b9e",
-   "thumb": "img/e904f4ed4b9e.jpg"
   }
  ],
  "errores": {},
@@ -1075,7 +1092,7 @@
    "id": "benavides-escalonado",
    "nombre": "Benavides · Descuento Escalonado Mounjaro",
    "url": "https://www.benavides.com.mx/terminos-y-condiciones",
-   "verificado": "2026-12-20T17:01-06:00",
+   "verificado": "2026-12-21T04:07-06:00",
    "cambio": false,
    "error": null,
    "texto": "Descuento aplica presentando la tarjeta Benavides Recompensas, limitado a 2 piezas de cualquier presentación al mes (30 días) por cliente. El descuento es intransferible y está ligado a la tarjeta Benavides Recompensas, que recibe la comunicación. Promoción válida con un máximo de 2 piezas por cliente, sin importar la presentación. El límite es total por marca, no por presentación. El descuento se aplicará a las 2 piezas de menor precio. Promoción sujeta a la compra de productos participantes. El descuento se asigna de forma progresiva conforme a la frecuencia de compra dentro del periodo establecido. El descuento máximo se otorga con la 4ª compra. Para conservar o incrementar el nivel de descuento, las compras deberán realizarse dentro de los 35 días posteriores a la compra anterior; en caso contrario, el beneficio se reiniciará al nivel inicial (primera compra). Los descuentos, vigencias y beneficios pueden variar según el historial de compra del cliente. No acumulable con otras promociones. La contabilización de compras acumuladas comienza a partir del lanzamiento de este programa de adherencia; no incluye compras retroactivas. No aplica en devoluciones. Consulta a tu médico. Evita automedicarte.",
